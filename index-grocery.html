@@ -1,0 +1,2508 @@
+<!DOCTYPE html>
+<html lang="fa" class="light scroll-smooth" dir="rtl">
+
+
+<!-- Mirrored from https://cartzio.vercel.app/layouts/index-grocery.html by HTTrack Website Copier/3.x [XR&CO], Sun, 20 Dec 2026 22:33:36 GMT -->
+<!-- Added by HTTrack --><meta http-equiv="content-type" content="text/html;charset=utf-8" /><!-- /Added by HTTrack -->
+<head>
+    <meta charset="UTF-8">
+    <title>Cartzio - Fashion Store eCommerce Tailwind CSS Landing Template</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta content="Fashion Store eCommerce Tailwind CSS Landing Template" name="description">
+    <meta content="Shop, Fashion, eCommerce, Cart, Shop Cart, tailwind css, Admin, Landing" name="keywords">
+    <meta name="author" content="Shreethemes">
+    <meta name="website" content="https://shreethemes.in/">
+    <meta name="email" content="support@shreethemes.in">
+    <meta name="version" content="1.5.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+    <!-- favicon -->
+    <link rel="shortcut icon" href="assets/images/favicon.ico">
+
+    <!-- Css -->
+    <link href="assets/libs/tiny-slider/tiny-slider.css" rel="stylesheet">
+    <!-- Main Css -->
+    <link href="assets/libs/remixicon/fonts/remixicon.css" rel="stylesheet" type="text/css" />
+    <link href="assets/css/tailwind.css" rel="stylesheet" type="text/css">
+
+</head>
+
+<body class="dark:bg-slate-900">
+    <!-- Loader Start -->
+    <!-- <div id="preloader">
+            <div id="status">
+                <div class="spinner">
+                    <div class="double-bounce1"></div>
+                    <div class="double-bounce2"></div>
+                </div>
+            </div>
+        </div> -->
+    <!-- Loader End -->
+    <!-- TAGLINE inset-s-->
+    <div class="tagline bg-slate-900">
+        <div class="container relative">
+            <div class="grid grid-cols-1">
+                <div class="text-center">
+                    <h6 class="text-white font-medium">Refer a friend & get $50 in credits each 🎉</h6>
+                </div>
+            </div>
+        </div><!--end container-->
+    </div><!--end tagline-->
+    <!-- TAGLINE END-->
+    <!-- Start Navbar -->
+    <nav id="topnav" class="defaultscroll is-sticky tagline-height">
+        <div class="container relative">
+            <!-- Logo container-->
+            <a class="logo" href="index.html">
+                <div>
+                    <img src="assets/images/logo-dark.png" class="h-5.5 inline-block dark:hidden" alt="">
+                    <img src="assets/images/logo-white.png" class="h-5.5 hidden dark:inline-block" alt="">
+                </div>
+            </a>
+            <!-- End Logo container-->
+
+            <!-- Start Mobile Toggle -->
+            <div class="menu-extras">
+                <div class="menu-item">
+                    <a class="navbar-toggle" id="isToggle" onclick="toggleMenu()">
+                        <div class="lines">
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                        </div>
+                    </a>
+                </div>
+            </div>
+            <!-- End Mobile Toggle -->
+
+            <!--Login button inset-s-->
+            <ul class="buy-button list-none mb-0">
+                <li class="dropdown inline-block relative pe-1">
+                    <button data-dropdown-toggle="dropdown" class="dropdown-toggle align-middle inline-flex"
+                        type="button">
+                        <i class="ri-search-line"></i>
+                    </button>
+                    <!-- Dropdown menu -->
+                    <div class="dropdown-menu absolute overflow-hidden inset-e-0 m-0 mt-5 z-10 md:w-52 w-48 rounded-md bg-white dark:bg-slate-900 shadow-sm dark:shadow-gray-800 hidden"
+                        onclick="event.stopPropagation();">
+                        <div class="relative">
+                            <i class="ri-search-line absolute top-2.25 inset-e-3"></i>
+                            <input type="text"
+                                class="h-9 px-3 pe-10 w-full border-0 focus:ring-0 outline-none bg-white dark:bg-slate-900 shadow-sm dark:shadow-gray-800"
+                                name="s" id="searchItem" placeholder="Search...">
+                        </div>
+                    </div>
+                </li>
+
+                <li class="dropdown inline-block relative ps-0.5">
+                    <button data-dropdown-toggle="dropdown"
+                        class="dropdown-toggle size-9 inline-flex items-center justify-center tracking-wide align-middle duration-500 text-base text-center rounded-full bg-primary border border-primary text-white"
+                        type="button">
+                        <i class="ri-shopping-cart-line"></i>
+                    </button>
+                    <!-- Dropdown menu -->
+                    <div class="dropdown-menu absolute inset-e-0 m-0 mt-4 z-10 w-64 rounded-md bg-white dark:bg-slate-900 shadow-sm dark:shadow-gray-800 hidden"
+                        onclick="event.stopPropagation();">
+                        <ul class="py-3 text-start" aria-labelledby="dropdownDefault">
+                            <li>
+                                <a href="#" class="flex items-center justify-between py-1.5 px-4">
+                                    <span class="flex items-center">
+                                        <img src="assets/images/shop/trendy-shirt.jpg"
+                                            class="rounded-sm shadow-sm dark:shadow-gray-800 w-9" alt="">
+                                        <span class="ms-3">
+                                            <span class="block font-semibold">T-shirt (M)</span>
+                                            <span class="block text-sm text-slate-400">$320 X 2</span>
+                                        </span>
+                                    </span>
+
+                                    <span class="font-semibold">$640</span>
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="#" class="flex items-center justify-between py-1.5 px-4">
+                                    <span class="flex items-center">
+                                        <img src="assets/images/shop/luxurious-bag2.jpg"
+                                            class="rounded-sm shadow-sm dark:shadow-gray-800 w-9" alt="">
+                                        <span class="ms-3">
+                                            <span class="block font-semibold">Bag</span>
+                                            <span class="block text-sm text-slate-400">$50 X 5</span>
+                                        </span>
+                                    </span>
+
+                                    <span class="font-semibold">$250</span>
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="#" class="flex items-center justify-between py-1.5 px-4">
+                                    <span class="flex items-center">
+                                        <img src="assets/images/shop/apple-smart-watch.jpg"
+                                            class="rounded-sm shadow-sm dark:shadow-gray-800 w-9" alt="">
+                                        <span class="ms-3">
+                                            <span class="block font-semibold">Watch (Men)</span>
+                                            <span class="block text-sm text-slate-400">$800 X 1</span>
+                                        </span>
+                                    </span>
+
+                                    <span class="font-semibold">$800</span>
+                                </a>
+                            </li>
+
+                            <li class="border-t border-gray-100 dark:border-gray-800 my-2"></li>
+
+                            <li class="flex items-center justify-between py-1.5 px-4">
+                                <h6 class="font-semibold mb-0">Total($):</h6>
+                                <h6 class="font-semibold mb-0">$1690</h6>
+                            </li>
+
+                            <li class="py-1.5 px-4">
+                                <span class="text-center block">
+                                    <a href="javascript:void(0)"
+                                        class="py-1.25 px-4 inline-block font-semibold tracking-wide align-middle duration-500 text-sm text-center rounded-md bg-primary border border-primary text-white">View
+                                        Cart</a>
+                                    <a href="javascript:void(0)"
+                                        class="py-1.25 px-4 inline-block font-semibold tracking-wide align-middle duration-500 text-sm text-center rounded-md bg-primary border border-primary text-white">Checkout</a>
+                                </span>
+                                <p class="text-sm text-slate-400 mt-1">*T&C Apply</p>
+                            </li>
+                        </ul>
+                    </div>
+                </li>
+
+                <li class="inline-block ps-0.5">
+                    <a href="javascript:void(0)"
+                        class="size-9 inline-flex items-center justify-center tracking-wide align-middle duration-500 text-base text-center rounded-full bg-primary text-white">
+                        <i class="ri-heart-line"></i>
+                    </a>
+                </li>
+
+                <li class="dropdown inline-block relative ps-0.5">
+                    <button data-dropdown-toggle="dropdown" class="dropdown-toggle items-center" type="button">
+                        <span
+                            class="size-9 inline-flex items-center justify-center tracking-wide align-middle duration-500 text-base text-center rounded-full border border-primary bg-primary text-white"><img
+                                src="assets/images/client/16.jpg" class="rounded-full" alt=""></span>
+                    </button>
+                    <!-- Dropdown menu -->
+                    <div class="dropdown-menu absolute inset-e-0 m-0 mt-4 z-10 w-48 rounded-md overflow-hidden bg-white dark:bg-slate-900 shadow-sm dark:shadow-gray-700 hidden"
+                        onclick="event.stopPropagation();">
+                        <ul class="py-2 text-start">
+                            <li>
+                                <p class="text-slate-400 pt-2 px-4">Welcome Jesus!</p>
+                            </li>
+                            <li>
+                                <p class="flex items-center font-medium py-2 px-4"><i
+                                        class="ri-money-dollar-circle-line me-2"></i> Balance: <span
+                                        class="text-primary ms-2">$ 245.10</span></p>
+                            </li>
+                            <li>
+                                <a href="user-account.html"
+                                    class="flex items-center font-medium py-2 px-4 dark:text-white/70 hover:text-primary dark:hover:text-white"><i
+                                        class="ri-user-line me-2"></i>Account</a>
+                            </li>
+                            <li>
+                                <a href="helpcenter.html"
+                                    class="flex items-center font-medium py-2 px-4 dark:text-white/70 hover:text-primary dark:hover:text-white"><i
+                                        class="ri-question-line me-2"></i>Helpcenter</a>
+                            </li>
+                            <li>
+                                <a href="user-setting.html"
+                                    class="flex items-center font-medium py-2 px-4 dark:text-white/70 hover:text-primary dark:hover:text-white"><i
+                                        class="ri-settings-line me-2"></i>Settings</a>
+                            </li>
+                            <li class="border-t border-gray-100 dark:border-gray-800 my-2"></li>
+                            <li>
+                                <a href="login.html"
+                                    class="flex items-center font-medium py-2 px-4 dark:text-white/70 hover:text-primary dark:hover:text-white"><i
+                                        class="ri-logout-circle-r-line me-2"></i>Logout</a>
+                            </li>
+                        </ul>
+                    </div>
+                </li><!--end dropdown-->
+            </ul>
+            <!--Login button inset-e-->
+
+            <div id="navigation">
+                <!-- Navigation Menu-->
+                <ul class="navigation-menu">
+                    <li class="has-submenu parent-menu-item">
+                        <a href="javascript:void(0)">Hero</a><span class="menu-arrow"></span>
+                        <ul class="submenu">
+                            <li><a href="index.html" class="sub-menu-item">Fashion One</a></li>
+                            <li><a href="index-fashion-two.html" class="sub-menu-item">Fashion Two</a></li>
+                            <li><a href="index-fashion-three.html" class="sub-menu-item">Fashion Three</a></li>
+                            <li><a href="index-fashion-four.html" class="sub-menu-item">Fashion Four</a></li>
+                            <li><a href="index-grocery.html" class="sub-menu-item">Grocery <span
+                                        class="bg-red-600 inline-block text-white text-[10px] font-bold px-2.5 py-0.5 rounded-sm h-5 ms-1">New</span></a>
+                            </li>
+                            <li><a href="index-modern.html" class="sub-menu-item">Modern Shop <span
+                                        class="bg-red-600 inline-block text-white text-[10px] font-bold px-2.5 py-0.5 rounded-sm h-5 ms-1">New</span></a>
+                            </li>
+                        </ul>
+                    </li>
+
+                    <li class="has-submenu parent-parent-menu-item">
+                        <a href="javascript:void(0)">Products</a><span class="menu-arrow"></span>
+
+                        <ul class="submenu megamenu">
+                            <li>
+                                <ul>
+                                    <li class="megamenu-head">Product Features</li>
+                                    <li><a href="#!" class="sub-menu-item">Bundle - Upsell</a></li>
+                                    <li><a href="#!" class="sub-menu-item">Hot Stock</a></li>
+                                    <li><a href="#!" class="sub-menu-item">Sticky Add To Cart</a></li>
+                                    <li><a href="#!" class="sub-menu-item">Notify Me (Out Of Stock)</a></li>
+                                    <li><a href="#!" class="sub-menu-item">Ask An Expert</a></li>
+                                    <li><a href="#!" class="sub-menu-item">Variant Image Grouped</a></li>
+                                    <li><a href="#!" class="sub-menu-item">Wishlist</a></li>
+                                    <li><a href="#!" class="sub-menu-item">Trust Badge</a></li>
+                                    <li><a href="#!" class="sub-menu-item">Delivery Information</a></li>
+                                </ul>
+                            </li>
+
+                            <li>
+                                <ul>
+                                    <li class="megamenu-head">Product Features</li>
+                                    <li><a href="#!" class="sub-menu-item">Sold In Last</a></li>
+                                    <li><a href="#!" class="sub-menu-item">Color Comparison</a></li>
+                                    <li><a href="#!" class="sub-menu-item">Product Swatches</a></li>
+                                    <li><a href="#!" class="sub-menu-item">Product Select Options</a></li>
+                                    <li><a href="#!" class="sub-menu-item">Pre-Order</a></li>
+                                    <li><a href="#!" class="sub-menu-item">Product 3D, AR Models</a></li>
+                                    <li><a href="#!" class="sub-menu-item">Terms And Conditions Checkbox</a></li>
+                                    <li><a href="#!" class="sub-menu-item">Variant Metafield Description</a></li>
+                                    <li><a href="#!" class="sub-menu-item">Variant Metafield Property</a></li>
+                                </ul>
+                            </li>
+
+                            <li>
+                                <ul>
+                                    <li class="megamenu-head">Product Features</li>
+                                    <li><a href="#!" class="sub-menu-item">Product Video</a></li>
+                                    <li><a href="#!" class="sub-menu-item">Size Chart</a></li>
+                                    <li><a href="#!" class="sub-menu-item">Dynamic Checkout</a></li>
+                                    <li><a href="#!" class="sub-menu-item">Product Countdown</a></li>
+                                    <li><a href="#!" class="sub-menu-item">Custom Content</a></li>
+                                    <li><a href="#!" class="sub-menu-item">Custom Options</a></li>
+                                    <li><a href="#!" class="sub-menu-item">Product Combo</a></li>
+                                    <li><a href="#!" class="sub-menu-item">Product Complementary</a></li>
+                                    <li><a href="#!" class="sub-menu-item">Auto Discount</a></li>
+                                </ul>
+                            </li>
+
+                            <li>
+                                <ul>
+                                    <li class="megamenu-head">Product Features</li>
+                                    <li><a href="#!" class="sub-menu-item">Custom Product Tabs</a></li>
+                                    <li><a href="#!" class="sub-menu-item">Vertical Product Tab</a></li>
+                                    <li><a href="#!" class="sub-menu-item">Horizontal Product Tab</a></li>
+                                    <li><a href="#!" class="sub-menu-item">Social Share</a></li>
+                                    <li><a href="#!" class="sub-menu-item">Related Products</a></li>
+                                    <li><a href="#!" class="sub-menu-item">Recently Viewed Products</a></li>
+                                    <li><a href="#!" class="sub-menu-item">Custom Label</a></li>
+                                    <li><a href="#!" class="sub-menu-item">Local Pick Up</a></li>
+                                </ul>
+                            </li>
+
+                            <li>
+                                <ul>
+                                    <li class="megamenu-head"><img src="assets/images/cta.png" alt=""></li>
+
+                                    <li class="text-center"><a href="#!"
+                                            class="py-2 px-5 inline-block font-medium tracking-wide align-middle duration-500 text-base text-center bg-primary/10 text-primary rounded-md me-2 mt-2"><i
+                                                class="ri-shopping-cart-line"></i> Shop Now</a></li>
+                                </ul>
+                            </li>
+                        </ul>
+                    </li>
+
+                    <li class="has-submenu parent-parent-menu-item"><a href="javascript:void(0)"> Shop </a><span
+                            class="menu-arrow"></span>
+                        <ul class="submenu">
+                            <li class="has-submenu parent-menu-item">
+                                <a href="javascript:void(0)"> Shop Grid </a><span class="submenu-arrow"></span>
+                                <ul class="submenu">
+                                    <li><a href="shop-grid.html" class="sub-menu-item">Shop Grid</a></li>
+                                    <li><a href="shop-grid-left-sidebar.html" class="sub-menu-item">Grid Left
+                                            Sidebar</a></li>
+                                    <li><a href="shop-grid-right-sidebar.html" class="sub-menu-item">Grid Right
+                                            Sidebar</a></li>
+                                </ul>
+                            </li>
+
+                            <li class="has-submenu parent-menu-item">
+                                <a href="javascript:void(0)"> Shop List </a><span class="submenu-arrow"></span>
+                                <ul class="submenu">
+                                    <li><a href="shop-list.html" class="sub-menu-item">Shop List</a></li>
+                                    <li><a href="shop-list-left-sidebar.html" class="sub-menu-item">List Left
+                                            Sidebar</a></li>
+                                    <li><a href="shop-list-right-sidebar.html" class="sub-menu-item">List Right
+                                            Sidebar</a></li>
+                                </ul>
+                            </li>
+
+                            <li class="has-submenu parent-menu-item">
+                                <a href="javascript:void(0)"> Shop Detail </a><span class="submenu-arrow"></span>
+                                <ul class="submenu">
+                                    <li><a href="product-detail-one.html" class="sub-menu-item">Product Detail One</a>
+                                    </li>
+                                    <li><a href="product-detail-two.html" class="sub-menu-item">Product Detail Two</a>
+                                    </li>
+                                    <li><a href="product-detail-three.html" class="sub-menu-item">Product Detail
+                                            Three</a></li>
+                                </ul>
+                            </li>
+                            <li><a href="shop-cart.html" class="sub-menu-item">Shop Cart</a></li>
+                            <li><a href="shop-checkout.html" class="sub-menu-item">Checkout</a></li>
+                            <li><a href="our-store.html" class="sub-menu-item">Our Store</a></li>
+                            <li><a href="brands.html" class="sub-menu-item">Brands</a></li>
+                            <li><a href="compare-product.html" class="sub-menu-item">Compare Product</a></li>
+                            <li><a href="recently-viewed-product.html" class="sub-menu-item">Recently Viewed
+                                    Products</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="has-submenu parent-parent-menu-item">
+                        <a href="javascript:void(0)">Pages</a><span class="menu-arrow"></span>
+                        <ul class="submenu">
+                            <li><a href="aboutus.html" class="sub-menu-item">About Us</a></li>
+
+                            <li class="has-submenu parent-menu-item"><a href="javascript:void(0)"> My Account</a><span
+                                    class="submenu-arrow"></span>
+                                <ul class="submenu">
+                                    <li><a href="user-account.html" class="sub-menu-item">User Account</a></li>
+                                    <li><a href="user-billing.html" class="sub-menu-item">Billing</a></li>
+                                    <li><a href="user-payment.html" class="sub-menu-item">Payment</a></li>
+                                    <li><a href="user-invoice.html" class="sub-menu-item">Invoice</a></li>
+                                    <li><a href="user-social.html" class="sub-menu-item">Social</a></li>
+                                    <li><a href="user-notification.html" class="sub-menu-item">Notification</a></li>
+                                    <li><a href="user-setting.html" class="sub-menu-item">Setting</a></li>
+                                </ul>
+                            </li>
+
+                            <li class="has-submenu parent-menu-item"><a href="javascript:void(0)"> Email Template
+                                </a><span class="submenu-arrow"></span>
+                                <ul class="submenu">
+                                    <li><a href="email-confirmation.html" class="sub-menu-item"> Confirmation</a></li>
+                                    <li><a href="email-cart.html" class="sub-menu-item"> Cart</a></li>
+                                    <li><a href="email-offers.html" class="sub-menu-item"> Offers</a></li>
+                                    <li><a href="email-order-success.html" class="sub-menu-item"> Order Success</a></li>
+                                    <li><a href="email-gift-voucher.html" class="sub-menu-item"> Gift Voucher</a></li>
+                                    <li><a href="email-reset-password.html" class="sub-menu-item"> Reset Password</a>
+                                    </li>
+                                    <li><a href="email-item-review.html" class="sub-menu-item"> Item Review</a></li>
+                                </ul>
+                            </li>
+
+                            <li class="has-submenu parent-menu-item"><a href="javascript:void(0)"> Blog </a><span
+                                    class="submenu-arrow"></span>
+                                <ul class="submenu">
+                                    <li><a href="blogs.html" class="sub-menu-item"> Blogs</a></li>
+                                    <li><a href="blog-detail.html" class="sub-menu-item"> Blog Detail</a></li>
+                                </ul>
+                            </li>
+
+                            <li><a href="career.html" class="sub-menu-item">Career </a></li>
+
+                            <li class="has-submenu parent-menu-item">
+                                <a href="javascript:void(0)"> Helpcenter </a><span class="submenu-arrow"></span>
+                                <ul class="submenu">
+                                    <li><a href="helpcenter.html" class="sub-menu-item">Overview</a></li>
+                                    <li><a href="helpcenter-faqs.html" class="sub-menu-item">FAQs</a></li>
+                                    <li><a href="helpcenter-guides.html" class="sub-menu-item">Guides</a></li>
+                                    <li><a href="helpcenter-support.html" class="sub-menu-item">Support</a></li>
+                                </ul>
+                            </li>
+
+                            <li class="has-submenu parent-menu-item"><a href="javascript:void(0)"> Auth Pages </a><span
+                                    class="submenu-arrow"></span>
+                                <ul class="submenu">
+                                    <li><a href="login.html" class="sub-menu-item"> Login</a></li>
+                                    <li><a href="signup.html" class="sub-menu-item"> Signup</a></li>
+                                    <li><a href="forgot-password.html" class="sub-menu-item"> Forgot Password</a></li>
+                                    <li><a href="lock-screen.html" class="sub-menu-item"> Lock Screen</a></li>
+                                </ul>
+                            </li>
+
+                            <li class="has-submenu parent-menu-item"><a href="javascript:void(0)"> Utility </a><span
+                                    class="submenu-arrow"></span>
+                                <ul class="submenu">
+                                    <li><a href="terms.html" class="sub-menu-item">Terms of Services</a></li>
+                                    <li><a href="privacy.html" class="sub-menu-item">Privacy Policy</a></li>
+                                </ul>
+                            </li>
+
+                            <li class="has-submenu parent-menu-item"><a href="javascript:void(0)"> Special </a><span
+                                    class="submenu-arrow"></span>
+                                <ul class="submenu">
+                                    <li><a href="comingsoon.html" class="sub-menu-item"> Coming Soon</a></li>
+                                    <li><a href="maintenance.html" class="sub-menu-item"> Maintenance</a></li>
+                                    <li><a href="error.html" class="sub-menu-item"> 404!</a></li>
+                                </ul>
+                            </li>
+
+                            <li class="has-submenu parent-menu-item"><a href="javascript:void(0)"> Multi Level
+                                    Menu</a><span class="submenu-arrow"></span>
+                                <ul class="submenu">
+                                    <li><a href="javascript:void(0)" class="sub-menu-item">Level 1.0</a></li>
+                                    <li class="has-submenu child-menu-item"><a href="javascript:void(0)"> Level 2.0
+                                        </a><span class="submenu-arrow"></span>
+                                        <ul class="submenu">
+                                            <li><a href="javascript:void(0)" class="sub-menu-item">Level 2.1</a></li>
+                                            <li><a href="javascript:void(0)" class="sub-menu-item">Level 2.2</a></li>
+                                        </ul>
+                                    </li>
+                                </ul>
+                            </li>
+                        </ul>
+                    </li>
+
+                    <li><a href="sale.html" class="sub-menu-item">Sale</a></li>
+
+                    <li><a href="contact.html" class="sub-menu-item">Contact</a></li>
+                </ul><!--end navigation menu-->
+            </div><!--end navigation-->
+        </div><!--end container-->
+    </nav><!--end header-->
+    <!-- End Navbar -->
+
+    <!-- Start Hero -->
+    <section
+        class="relative md:flex table w-full items-center md:h-screen py-36 bg-[url('../../assets/images/hero/grocery.png')] bg-center bg-no-repeat bg-cover">
+        <div class="absolute inset-0 bg-amber-600/10"></div>
+        <div class="container relative">
+            <div class="grid grid-cols-1 justify-center">
+                <div class="">
+                    <span class="uppercase font-semibold text-lg">Grocery Store</span>
+                    <h4 class="md:text-6xl text-4xl md:leading-normal leading-normal font-bold capitalize my-3">We bring
+                        the <br> store to your door</h4>
+                    <p class="text-lg text-slate-400">Our latest collection of essential basics.</p>
+
+                    <div class="mt-6">
+                        <a href="#"
+                            class="py-2 px-5 inline-block font-semibold tracking-wide align-middle text-center bg-primary/10 hover:bg-primary text-primary hover:text-white rounded-md">Shop
+                            Now <i class="ri-arrow-right-s-line"></i></a>
+                    </div>
+                </div>
+            </div><!--end grid-->
+        </div><!--end container-->
+    </section><!--end section-->
+    <!-- End Hero -->
+
+    <!-- Start -->
+    <section class="relative py-16">
+        <div class="container relative">
+            <div class="grid grid-cols-1">
+                <div class="tiny-six-item">
+                    <div class="tiny-slide">
+                        <a href="#" class="group p-4 rounded-md shadow-sm dark:shadow-gray-800 block text-center m-2">
+                            <img src="assets/images/grocery/vegetable.png" class="size-20 block mx-auto" alt="">
+
+                            <span class="block mx-auto font-semibold group-hover:text-primary mt-3">Fruits & <br>
+                                Vegetables</span>
+                        </a>
+                    </div><!--end content-->
+
+                    <div class="tiny-slide">
+                        <a href="#" class="group p-4 rounded-md shadow-sm dark:shadow-gray-800 block text-center m-2">
+                            <img src="assets/images/grocery/dairy-products.png" class="size-20 block mx-auto" alt="">
+
+                            <span class="block mx-auto font-semibold group-hover:text-primary mt-3">Dairy Products &
+                                <br> Bread </span>
+                        </a>
+                    </div><!--end content-->
+
+                    <div class="tiny-slide">
+                        <a href="#" class="group p-4 rounded-md shadow-sm dark:shadow-gray-800 block text-center m-2">
+                            <img src="assets/images/grocery/flour.png" class="size-20 block mx-auto" alt="">
+
+                            <span class="block mx-auto font-semibold group-hover:text-primary mt-3">Atta, Rice, Dal <br>
+                                & Oil</span>
+                        </a>
+                    </div><!--end content-->
+
+                    <div class="tiny-slide">
+                        <a href="#" class="group p-4 rounded-md shadow-sm dark:shadow-gray-800 block text-center m-2">
+                            <img src="assets/images/grocery/instant-noodles.png" class="size-20 block mx-auto" alt="">
+
+                            <span class="block mx-auto font-semibold group-hover:text-primary mt-3">Packaged Foods <br>
+                                & Noodles</span>
+                        </a>
+                    </div><!--end content-->
+
+                    <div class="tiny-slide">
+                        <a href="#" class="group p-4 rounded-md shadow-sm dark:shadow-gray-800 block text-center m-2">
+                            <img src="assets/images/grocery/meat-eggs.png" class="size-20 block mx-auto" alt="">
+
+                            <span class="block mx-auto font-semibold group-hover:text-primary mt-3">Meat, Fish, Eggs
+                                <br> & Non-veg</span>
+                        </a>
+                    </div><!--end content-->
+
+                    <div class="tiny-slide">
+                        <a href="#" class="group p-4 rounded-md shadow-sm dark:shadow-gray-800 block text-center m-2">
+                            <img src="assets/images/grocery/coffee-cup.png" class="size-20 block mx-auto" alt="">
+
+                            <span class="block mx-auto font-semibold group-hover:text-primary mt-3">Tea & <br> Coffee
+                                Powder</span>
+                        </a>
+                    </div><!--end content-->
+
+                    <div class="tiny-slide">
+                        <a href="#" class="group p-4 rounded-md shadow-sm dark:shadow-gray-800 block text-center m-2">
+                            <img src="assets/images/grocery/condiment-ingredient.png" class="size-20 block mx-auto"
+                                alt="">
+
+                            <span class="block mx-auto font-semibold group-hover:text-primary mt-3">Breakfast & <br>
+                                Sauces</span>
+                        </a>
+                    </div><!--end content-->
+
+                    <div class="tiny-slide">
+                        <a href="#" class="group p-4 rounded-md shadow-sm dark:shadow-gray-800 block text-center m-2">
+                            <img src="assets/images/grocery/almond.png" class="size-20 block mx-auto" alt="">
+
+                            <span class="block mx-auto font-semibold group-hover:text-primary mt-3">Masala & <br> Dry
+                                Fruits</span>
+                        </a>
+                    </div><!--end content-->
+
+                    <div class="tiny-slide">
+                        <a href="#" class="group p-4 rounded-md shadow-sm dark:shadow-gray-800 block text-center m-2">
+                            <img src="assets/images/grocery/chocolate.png" class="size-20 block mx-auto" alt="">
+
+                            <span class="block mx-auto font-semibold group-hover:text-primary mt-3">Chocolates & <br>
+                                Sweets Cravings</span>
+                        </a>
+                    </div><!--end content-->
+
+                    <div class="tiny-slide">
+                        <a href="#" class="group p-4 rounded-md shadow-sm dark:shadow-gray-800 block text-center m-2">
+                            <img src="assets/images/grocery/frozen-food.png" class="size-20 block mx-auto" alt="">
+
+                            <span class="block mx-auto font-semibold group-hover:text-primary mt-3">Frozen Foods <br>
+                                Packets</span>
+                        </a>
+                    </div><!--end content-->
+
+                    <div class="tiny-slide">
+                        <a href="#" class="group p-4 rounded-md shadow-sm dark:shadow-gray-800 block text-center m-2">
+                            <img src="assets/images/grocery/ice-cream.png" class="size-20 block mx-auto" alt="">
+
+                            <span class="block mx-auto font-semibold group-hover:text-primary mt-3">Ice Creams & <br>
+                                Candy</span>
+                        </a>
+                    </div><!--end content-->
+                </div>
+            </div>
+        </div>
+
+        <div class="container relative mt-16">
+            <div class="grid items-end md:grid-cols-2 mb-6">
+                <div class="md:text-start text-center">
+                    <h5 class="font-semibold text-2xl leading-normal">Fruits & Vegetables</h5>
+                </div>
+
+                <div class="md:text-end hidden md:block">
+                    <a href="shop-grid.html" class="text-slate-400 hover:text-primary">See More Items <i
+                            class="ri-arrow-right-s-line"></i></a>
+                </div>
+            </div><!--end grid-->
+
+            <div class="grid grid-cols-1">
+                <div class="tiny-vegetable-item">
+                    <div class="tiny-slide">
+                        <div class="group m-2">
+                            <div
+                                class="relative overflow-hidden shadow-sm dark:shadow-gray-800 group-hover:shadow-lg group-hover:dark:shadow-gray-800 rounded-md duration-500">
+                                <img src="assets/images/grocery/items/Broccoli.jpg"
+                                    class="group-hover:scale-110 duration-500" alt="">
+
+                                <div class="absolute -bottom-20 group-hover:bottom-3 inset-s-3 inset-e-3 duration-500">
+                                    <a href="shop-cart.html"
+                                        class="py-2 px-5 inline-block font-semibold tracking-wide align-middle duration-500 text-base text-center bg-slate-900 text-white w-full rounded-md">Add
+                                        to Cart</a>
+                                </div>
+
+                                <ul
+                                    class="list-none absolute top-2.5 inset-e-4 opacity-0 group-hover:opacity-100 duration-500 space-y-1">
+                                    <li><a href="javascript:void(0)"
+                                            class="size-10 inline-flex items-center justify-center tracking-wide align-middle duration-500 text-center rounded-full bg-white text-slate-900 hover:bg-slate-900 hover:text-white shadow"><i
+                                                class="ri-heart-line"></i></a></li>
+                                    <li class="mt-1"><a href="product-detail-one.html"
+                                            class="size-10 inline-flex items-center justify-center tracking-wide align-middle duration-500 text-center rounded-full bg-white text-slate-900 hover:bg-slate-900 hover:text-white shadow"><i
+                                                class="ri-eye-line"></i></a></li>
+                                    <li class="mt-1"><a href="javascript:void(0)"
+                                            class="size-10 inline-flex items-center justify-center tracking-wide align-middle duration-500 text-center rounded-full bg-white text-slate-900 hover:bg-slate-900 hover:text-white shadow"><i
+                                                class="ri-bookmark-line"></i></a></li>
+                                </ul>
+                            </div>
+
+                            <div class="mt-4">
+                                <a href="product-detail-one.html"
+                                    class="hover:text-primary text-lg font-medium">Broccoli</a>
+                                <div class="flex justify-between items-center mt-1">
+                                    <p>$16.00 <del class="text-slate-400">$21.00</del></p>
+                                    <ul class="font-medium text-amber-400 list-none">
+                                        <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                        <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                        <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                        <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                        <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div><!--end content-->
+                    </div>
+
+                    <div class="tiny-slide">
+                        <div class="group m-2">
+                            <div
+                                class="relative overflow-hidden shadow-sm dark:shadow-gray-800 group-hover:shadow-lg group-hover:dark:shadow-gray-800 rounded-md duration-500">
+                                <img src="assets/images/grocery/items/Cabbage.jpg"
+                                    class="group-hover:scale-110 duration-500" alt="">
+
+                                <div class="absolute -bottom-20 group-hover:bottom-3 inset-s-3 inset-e-3 duration-500">
+                                    <a href="shop-cart.html"
+                                        class="py-2 px-5 inline-block font-semibold tracking-wide align-middle duration-500 text-base text-center bg-slate-900 text-white w-full rounded-md">Add
+                                        to Cart</a>
+                                </div>
+
+                                <ul
+                                    class="list-none absolute top-2.5 inset-e-4 opacity-0 group-hover:opacity-100 duration-500 space-y-1">
+                                    <li><a href="javascript:void(0)"
+                                            class="size-10 inline-flex items-center justify-center tracking-wide align-middle duration-500 text-center rounded-full bg-white text-slate-900 hover:bg-slate-900 hover:text-white shadow"><i
+                                                class="ri-heart-line"></i></a></li>
+                                    <li class="mt-1"><a href="product-detail-one.html"
+                                            class="size-10 inline-flex items-center justify-center tracking-wide align-middle duration-500 text-center rounded-full bg-white text-slate-900 hover:bg-slate-900 hover:text-white shadow"><i
+                                                class="ri-eye-line"></i></a></li>
+                                    <li class="mt-1"><a href="javascript:void(0)"
+                                            class="size-10 inline-flex items-center justify-center tracking-wide align-middle duration-500 text-center rounded-full bg-white text-slate-900 hover:bg-slate-900 hover:text-white shadow"><i
+                                                class="ri-bookmark-line"></i></a></li>
+                                </ul>
+                            </div>
+
+                            <div class="mt-4">
+                                <a href="product-detail-one.html"
+                                    class="hover:text-primary text-lg font-medium">Cabbage</a>
+                                <div class="flex justify-between items-center mt-1">
+                                    <p>$16.00 <del class="text-slate-400">$21.00</del></p>
+                                    <ul class="font-medium text-amber-400 list-none">
+                                        <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                        <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                        <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                        <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                        <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div><!--end content-->
+                    </div>
+
+                    <div class="tiny-slide">
+                        <div class="group m-2">
+                            <div
+                                class="relative overflow-hidden shadow-sm dark:shadow-gray-800 group-hover:shadow-lg group-hover:dark:shadow-gray-800 rounded-md duration-500">
+                                <img src="assets/images/grocery/items/Capsicum-Red.jpg"
+                                    class="group-hover:scale-110 duration-500" alt="">
+
+                                <div class="absolute -bottom-20 group-hover:bottom-3 inset-s-3 inset-e-3 duration-500">
+                                    <a href="shop-cart.html"
+                                        class="py-2 px-5 inline-block font-semibold tracking-wide align-middle duration-500 text-base text-center bg-slate-900 text-white w-full rounded-md">Add
+                                        to Cart</a>
+                                </div>
+
+                                <ul
+                                    class="list-none absolute top-2.5 inset-e-4 opacity-0 group-hover:opacity-100 duration-500 space-y-1">
+                                    <li><a href="javascript:void(0)"
+                                            class="size-10 inline-flex items-center justify-center tracking-wide align-middle duration-500 text-center rounded-full bg-white text-slate-900 hover:bg-slate-900 hover:text-white shadow"><i
+                                                class="ri-heart-line"></i></a></li>
+                                    <li class="mt-1"><a href="product-detail-one.html"
+                                            class="size-10 inline-flex items-center justify-center tracking-wide align-middle duration-500 text-center rounded-full bg-white text-slate-900 hover:bg-slate-900 hover:text-white shadow"><i
+                                                class="ri-eye-line"></i></a></li>
+                                    <li class="mt-1"><a href="javascript:void(0)"
+                                            class="size-10 inline-flex items-center justify-center tracking-wide align-middle duration-500 text-center rounded-full bg-white text-slate-900 hover:bg-slate-900 hover:text-white shadow"><i
+                                                class="ri-bookmark-line"></i></a></li>
+                                </ul>
+                            </div>
+
+                            <div class="mt-4">
+                                <a href="product-detail-one.html" class="hover:text-primary text-lg font-medium">Red
+                                    Capsicum</a>
+                                <div class="flex justify-between items-center mt-1">
+                                    <p>$16.00 <del class="text-slate-400">$21.00</del></p>
+                                    <ul class="font-medium text-amber-400 list-none">
+                                        <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                        <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                        <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                        <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                        <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div><!--end content-->
+                    </div>
+
+                    <div class="tiny-slide">
+                        <div class="group m-2">
+                            <div
+                                class="relative overflow-hidden shadow-sm dark:shadow-gray-800 group-hover:shadow-lg group-hover:dark:shadow-gray-800 rounded-md duration-500">
+                                <img src="assets/images/grocery/items/Lady-Finger.jpg"
+                                    class="group-hover:scale-110 duration-500" alt="">
+
+                                <div class="absolute -bottom-20 group-hover:bottom-3 inset-s-3 inset-e-3 duration-500">
+                                    <a href="shop-cart.html"
+                                        class="py-2 px-5 inline-block font-semibold tracking-wide align-middle duration-500 text-base text-center bg-slate-900 text-white w-full rounded-md">Add
+                                        to Cart</a>
+                                </div>
+
+                                <ul
+                                    class="list-none absolute top-2.5 inset-e-4 opacity-0 group-hover:opacity-100 duration-500 space-y-1">
+                                    <li><a href="javascript:void(0)"
+                                            class="size-10 inline-flex items-center justify-center tracking-wide align-middle duration-500 text-center rounded-full bg-white text-slate-900 hover:bg-slate-900 hover:text-white shadow"><i
+                                                class="ri-heart-line"></i></a></li>
+                                    <li class="mt-1"><a href="product-detail-one.html"
+                                            class="size-10 inline-flex items-center justify-center tracking-wide align-middle duration-500 text-center rounded-full bg-white text-slate-900 hover:bg-slate-900 hover:text-white shadow"><i
+                                                class="ri-eye-line"></i></a></li>
+                                    <li class="mt-1"><a href="javascript:void(0)"
+                                            class="size-10 inline-flex items-center justify-center tracking-wide align-middle duration-500 text-center rounded-full bg-white text-slate-900 hover:bg-slate-900 hover:text-white shadow"><i
+                                                class="ri-bookmark-line"></i></a></li>
+                                </ul>
+                            </div>
+
+                            <div class="mt-4">
+                                <a href="product-detail-one.html" class="hover:text-primary text-lg font-medium">Lady
+                                    Finger</a>
+                                <div class="flex justify-between items-center mt-1">
+                                    <p>$16.00 <del class="text-slate-400">$21.00</del></p>
+                                    <ul class="font-medium text-amber-400 list-none">
+                                        <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                        <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                        <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                        <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                        <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div><!--end content-->
+                    </div>
+
+                    <div class="tiny-slide">
+                        <div class="group m-2">
+                            <div
+                                class="relative overflow-hidden shadow-sm dark:shadow-gray-800 group-hover:shadow-lg group-hover:dark:shadow-gray-800 rounded-md duration-500">
+                                <img src="assets/images/grocery/items/Onion.jpg"
+                                    class="group-hover:scale-110 duration-500" alt="">
+
+                                <div class="absolute -bottom-20 group-hover:bottom-3 inset-s-3 inset-e-3 duration-500">
+                                    <a href="shop-cart.html"
+                                        class="py-2 px-5 inline-block font-semibold tracking-wide align-middle duration-500 text-base text-center bg-slate-900 text-white w-full rounded-md">Add
+                                        to Cart</a>
+                                </div>
+
+                                <ul
+                                    class="list-none absolute top-2.5 inset-e-4 opacity-0 group-hover:opacity-100 duration-500 space-y-1">
+                                    <li><a href="javascript:void(0)"
+                                            class="size-10 inline-flex items-center justify-center tracking-wide align-middle duration-500 text-center rounded-full bg-white text-slate-900 hover:bg-slate-900 hover:text-white shadow"><i
+                                                class="ri-heart-line"></i></a></li>
+                                    <li class="mt-1"><a href="product-detail-one.html"
+                                            class="size-10 inline-flex items-center justify-center tracking-wide align-middle duration-500 text-center rounded-full bg-white text-slate-900 hover:bg-slate-900 hover:text-white shadow"><i
+                                                class="ri-eye-line"></i></a></li>
+                                    <li class="mt-1"><a href="javascript:void(0)"
+                                            class="size-10 inline-flex items-center justify-center tracking-wide align-middle duration-500 text-center rounded-full bg-white text-slate-900 hover:bg-slate-900 hover:text-white shadow"><i
+                                                class="ri-bookmark-line"></i></a></li>
+                                </ul>
+                            </div>
+
+                            <div class="mt-4">
+                                <a href="product-detail-one.html"
+                                    class="hover:text-primary text-lg font-medium">Onion</a>
+                                <div class="flex justify-between items-center mt-1">
+                                    <p>$16.00 <del class="text-slate-400">$21.00</del></p>
+                                    <ul class="font-medium text-amber-400 list-none">
+                                        <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                        <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                        <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                        <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                        <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div><!--end content-->
+                    </div>
+
+                    <div class="tiny-slide">
+                        <div class="group m-2">
+                            <div
+                                class="relative overflow-hidden shadow-sm dark:shadow-gray-800 group-hover:shadow-lg group-hover:dark:shadow-gray-800 rounded-md duration-500">
+                                <img src="assets/images/grocery/items/Organically-Grown-Potato.jpg"
+                                    class="group-hover:scale-110 duration-500" alt="">
+
+                                <div class="absolute -bottom-20 group-hover:bottom-3 inset-s-3 inset-e-3 duration-500">
+                                    <a href="shop-cart.html"
+                                        class="py-2 px-5 inline-block font-semibold tracking-wide align-middle duration-500 text-base text-center bg-slate-900 text-white w-full rounded-md">Add
+                                        to Cart</a>
+                                </div>
+
+                                <ul
+                                    class="list-none absolute top-2.5 inset-e-4 opacity-0 group-hover:opacity-100 duration-500 space-y-1">
+                                    <li><a href="javascript:void(0)"
+                                            class="size-10 inline-flex items-center justify-center tracking-wide align-middle duration-500 text-center rounded-full bg-white text-slate-900 hover:bg-slate-900 hover:text-white shadow"><i
+                                                class="ri-heart-line"></i></a></li>
+                                    <li class="mt-1"><a href="product-detail-one.html"
+                                            class="size-10 inline-flex items-center justify-center tracking-wide align-middle duration-500 text-center rounded-full bg-white text-slate-900 hover:bg-slate-900 hover:text-white shadow"><i
+                                                class="ri-eye-line"></i></a></li>
+                                    <li class="mt-1"><a href="javascript:void(0)"
+                                            class="size-10 inline-flex items-center justify-center tracking-wide align-middle duration-500 text-center rounded-full bg-white text-slate-900 hover:bg-slate-900 hover:text-white shadow"><i
+                                                class="ri-bookmark-line"></i></a></li>
+                                </ul>
+                            </div>
+
+                            <div class="mt-4">
+                                <a href="product-detail-one.html"
+                                    class="hover:text-primary text-lg font-medium">Organically Potato</a>
+                                <div class="flex justify-between items-center mt-1">
+                                    <p>$16.00 <del class="text-slate-400">$21.00</del></p>
+                                    <ul class="font-medium text-amber-400 list-none">
+                                        <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                        <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                        <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                        <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                        <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div><!--end content-->
+                    </div>
+                </div>
+            </div><!--end grid-->
+
+            <div class="grid grid-cols-1">
+                <div class="text-center mt-6 md:hidden block">
+                    <a href="shop-grid.html" class="text-slate-400 hover:text-primary">See More Items <i
+                            class="ri-arrow-right-s-line"></i></a>
+                </div>
+            </div>
+        </div><!--end container-->
+
+        <div class="container relative mt-16">
+            <div class="grid items-end md:grid-cols-2 mb-6">
+                <div class="md:text-start text-center">
+                    <h5 class="font-semibold text-2xl leading-normal">Dairy Products</h5>
+                </div>
+
+                <div class="md:text-end hidden md:block">
+                    <a href="shop-grid.html" class="text-slate-400 hover:text-primary">See More Items <i
+                            class="ri-arrow-right-s-line"></i></a>
+                </div>
+            </div><!--end grid-->
+
+            <div class="grid grid-cols-1">
+                <div class="tiny-dairy-item">
+                    <div class="tiny-slide">
+                        <div class="group m-2">
+                            <div
+                                class="relative overflow-hidden shadow-sm dark:shadow-gray-800 group-hover:shadow-lg group-hover:dark:shadow-gray-800 rounded-md duration-500">
+                                <img src="assets/images/grocery/items/Amul-A2-Buffalo-Fresh-Milk-Pouch.jpg"
+                                    class="group-hover:scale-110 duration-500" alt="">
+
+                                <div class="absolute -bottom-20 group-hover:bottom-3 inset-s-3 inset-e-3 duration-500">
+                                    <a href="shop-cart.html"
+                                        class="py-2 px-5 inline-block font-semibold tracking-wide align-middle duration-500 text-base text-center bg-slate-900 text-white w-full rounded-md">Add
+                                        to Cart</a>
+                                </div>
+
+                                <ul
+                                    class="list-none absolute top-2.5 inset-e-4 opacity-0 group-hover:opacity-100 duration-500 space-y-1">
+                                    <li><a href="javascript:void(0)"
+                                            class="size-10 inline-flex items-center justify-center tracking-wide align-middle duration-500 text-center rounded-full bg-white text-slate-900 hover:bg-slate-900 hover:text-white shadow"><i
+                                                class="ri-heart-line"></i></a></li>
+                                    <li class="mt-1"><a href="product-detail-one.html"
+                                            class="size-10 inline-flex items-center justify-center tracking-wide align-middle duration-500 text-center rounded-full bg-white text-slate-900 hover:bg-slate-900 hover:text-white shadow"><i
+                                                class="ri-eye-line"></i></a></li>
+                                    <li class="mt-1"><a href="javascript:void(0)"
+                                            class="size-10 inline-flex items-center justify-center tracking-wide align-middle duration-500 text-center rounded-full bg-white text-slate-900 hover:bg-slate-900 hover:text-white shadow"><i
+                                                class="ri-bookmark-line"></i></a></li>
+                                </ul>
+                            </div>
+
+                            <div class="mt-4">
+                                <a href="product-detail-one.html" class="hover:text-primary text-lg font-medium">Amul
+                                    Buffalo Fresh Milk</a>
+                                <div class="flex justify-between items-center mt-1">
+                                    <p>$16.00 <del class="text-slate-400">$21.00</del></p>
+                                    <ul class="font-medium text-amber-400 list-none">
+                                        <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                        <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                        <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                        <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                        <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div><!--end content-->
+                    </div>
+
+                    <div class="tiny-slide">
+                        <div class="group m-2">
+                            <div
+                                class="relative overflow-hidden shadow-sm dark:shadow-gray-800 group-hover:shadow-lg group-hover:dark:shadow-gray-800 rounded-md duration-500">
+                                <img src="assets/images/grocery/items/Amul-Fresh-Cream.jpg"
+                                    class="group-hover:scale-110 duration-500" alt="">
+
+                                <div class="absolute -bottom-20 group-hover:bottom-3 inset-s-3 inset-e-3 duration-500">
+                                    <a href="shop-cart.html"
+                                        class="py-2 px-5 inline-block font-semibold tracking-wide align-middle duration-500 text-base text-center bg-slate-900 text-white w-full rounded-md">Add
+                                        to Cart</a>
+                                </div>
+
+                                <ul
+                                    class="list-none absolute top-2.5 inset-e-4 opacity-0 group-hover:opacity-100 duration-500 space-y-1">
+                                    <li><a href="javascript:void(0)"
+                                            class="size-10 inline-flex items-center justify-center tracking-wide align-middle duration-500 text-center rounded-full bg-white text-slate-900 hover:bg-slate-900 hover:text-white shadow"><i
+                                                class="ri-heart-line"></i></a></li>
+                                    <li class="mt-1"><a href="product-detail-one.html"
+                                            class="size-10 inline-flex items-center justify-center tracking-wide align-middle duration-500 text-center rounded-full bg-white text-slate-900 hover:bg-slate-900 hover:text-white shadow"><i
+                                                class="ri-eye-line"></i></a></li>
+                                    <li class="mt-1"><a href="javascript:void(0)"
+                                            class="size-10 inline-flex items-center justify-center tracking-wide align-middle duration-500 text-center rounded-full bg-white text-slate-900 hover:bg-slate-900 hover:text-white shadow"><i
+                                                class="ri-bookmark-line"></i></a></li>
+                                </ul>
+                            </div>
+
+                            <div class="mt-4">
+                                <a href="product-detail-one.html" class="hover:text-primary text-lg font-medium">Amul
+                                    Fresh Cream</a>
+                                <div class="flex justify-between items-center mt-1">
+                                    <p>$16.00 <del class="text-slate-400">$21.00</del></p>
+                                    <ul class="font-medium text-amber-400 list-none">
+                                        <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                        <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                        <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                        <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                        <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div><!--end content-->
+                    </div>
+
+                    <div class="tiny-slide">
+                        <div class="group m-2">
+                            <div
+                                class="relative overflow-hidden shadow-sm dark:shadow-gray-800 group-hover:shadow-lg group-hover:dark:shadow-gray-800 rounded-md duration-500">
+                                <img src="assets/images/grocery/items/Amul-Fresh-Malai-Paneer.jpg"
+                                    class="group-hover:scale-110 duration-500" alt="">
+
+                                <div class="absolute -bottom-20 group-hover:bottom-3 inset-s-3 inset-e-3 duration-500">
+                                    <a href="shop-cart.html"
+                                        class="py-2 px-5 inline-block font-semibold tracking-wide align-middle duration-500 text-base text-center bg-slate-900 text-white w-full rounded-md">Add
+                                        to Cart</a>
+                                </div>
+
+                                <ul
+                                    class="list-none absolute top-2.5 inset-e-4 opacity-0 group-hover:opacity-100 duration-500 space-y-1">
+                                    <li><a href="javascript:void(0)"
+                                            class="size-10 inline-flex items-center justify-center tracking-wide align-middle duration-500 text-center rounded-full bg-white text-slate-900 hover:bg-slate-900 hover:text-white shadow"><i
+                                                class="ri-heart-line"></i></a></li>
+                                    <li class="mt-1"><a href="product-detail-one.html"
+                                            class="size-10 inline-flex items-center justify-center tracking-wide align-middle duration-500 text-center rounded-full bg-white text-slate-900 hover:bg-slate-900 hover:text-white shadow"><i
+                                                class="ri-eye-line"></i></a></li>
+                                    <li class="mt-1"><a href="javascript:void(0)"
+                                            class="size-10 inline-flex items-center justify-center tracking-wide align-middle duration-500 text-center rounded-full bg-white text-slate-900 hover:bg-slate-900 hover:text-white shadow"><i
+                                                class="ri-bookmark-line"></i></a></li>
+                                </ul>
+                            </div>
+
+                            <div class="mt-4">
+                                <a href="product-detail-one.html" class="hover:text-primary text-lg font-medium">Amul
+                                    Fresh Paneer</a>
+                                <div class="flex justify-between items-center mt-1">
+                                    <p>$16.00 <del class="text-slate-400">$21.00</del></p>
+                                    <ul class="font-medium text-amber-400 list-none">
+                                        <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                        <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                        <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                        <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                        <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div><!--end content-->
+                    </div>
+
+                    <div class="tiny-slide">
+                        <div class="group m-2">
+                            <div
+                                class="relative overflow-hidden shadow-sm dark:shadow-gray-800 group-hover:shadow-lg group-hover:dark:shadow-gray-800 rounded-md duration-500">
+                                <img src="assets/images/grocery/items/Amul-Gold-Full-Cream-Fresh-Milk-Pouch.jpg"
+                                    class="group-hover:scale-110 duration-500" alt="">
+
+                                <div class="absolute -bottom-20 group-hover:bottom-3 inset-s-3 inset-e-3 duration-500">
+                                    <a href="shop-cart.html"
+                                        class="py-2 px-5 inline-block font-semibold tracking-wide align-middle duration-500 text-base text-center bg-slate-900 text-white w-full rounded-md">Add
+                                        to Cart</a>
+                                </div>
+
+                                <ul
+                                    class="list-none absolute top-2.5 inset-e-4 opacity-0 group-hover:opacity-100 duration-500 space-y-1">
+                                    <li><a href="javascript:void(0)"
+                                            class="size-10 inline-flex items-center justify-center tracking-wide align-middle duration-500 text-center rounded-full bg-white text-slate-900 hover:bg-slate-900 hover:text-white shadow"><i
+                                                class="ri-heart-line"></i></a></li>
+                                    <li class="mt-1"><a href="product-detail-one.html"
+                                            class="size-10 inline-flex items-center justify-center tracking-wide align-middle duration-500 text-center rounded-full bg-white text-slate-900 hover:bg-slate-900 hover:text-white shadow"><i
+                                                class="ri-eye-line"></i></a></li>
+                                    <li class="mt-1"><a href="javascript:void(0)"
+                                            class="size-10 inline-flex items-center justify-center tracking-wide align-middle duration-500 text-center rounded-full bg-white text-slate-900 hover:bg-slate-900 hover:text-white shadow"><i
+                                                class="ri-bookmark-line"></i></a></li>
+                                </ul>
+                            </div>
+
+                            <div class="mt-4">
+                                <a href="product-detail-one.html" class="hover:text-primary text-lg font-medium">Amul
+                                    Gold Milk</a>
+                                <div class="flex justify-between items-center mt-1">
+                                    <p>$16.00 <del class="text-slate-400">$21.00</del></p>
+                                    <ul class="font-medium text-amber-400 list-none">
+                                        <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                        <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                        <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                        <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                        <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div><!--end content-->
+                    </div>
+
+                    <div class="tiny-slide">
+                        <div class="group m-2">
+                            <div
+                                class="relative overflow-hidden shadow-sm dark:shadow-gray-800 group-hover:shadow-lg group-hover:dark:shadow-gray-800 rounded-md duration-500">
+                                <img src="assets/images/grocery/items/Amulya-Dairy-Whitener-Pouch.jpg"
+                                    class="group-hover:scale-110 duration-500" alt="">
+
+                                <div class="absolute -bottom-20 group-hover:bottom-3 inset-s-3 inset-e-3 duration-500">
+                                    <a href="shop-cart.html"
+                                        class="py-2 px-5 inline-block font-semibold tracking-wide align-middle duration-500 text-base text-center bg-slate-900 text-white w-full rounded-md">Add
+                                        to Cart</a>
+                                </div>
+
+                                <ul
+                                    class="list-none absolute top-2.5 inset-e-4 opacity-0 group-hover:opacity-100 duration-500 space-y-1">
+                                    <li><a href="javascript:void(0)"
+                                            class="size-10 inline-flex items-center justify-center tracking-wide align-middle duration-500 text-center rounded-full bg-white text-slate-900 hover:bg-slate-900 hover:text-white shadow"><i
+                                                class="ri-heart-line"></i></a></li>
+                                    <li class="mt-1"><a href="product-detail-one.html"
+                                            class="size-10 inline-flex items-center justify-center tracking-wide align-middle duration-500 text-center rounded-full bg-white text-slate-900 hover:bg-slate-900 hover:text-white shadow"><i
+                                                class="ri-eye-line"></i></a></li>
+                                    <li class="mt-1"><a href="javascript:void(0)"
+                                            class="size-10 inline-flex items-center justify-center tracking-wide align-middle duration-500 text-center rounded-full bg-white text-slate-900 hover:bg-slate-900 hover:text-white shadow"><i
+                                                class="ri-bookmark-line"></i></a></li>
+                                </ul>
+                            </div>
+
+                            <div class="mt-4">
+                                <a href="product-detail-one.html" class="hover:text-primary text-lg font-medium">Amulya
+                                    Dairy Whitener</a>
+                                <div class="flex justify-between items-center mt-1">
+                                    <p>$16.00 <del class="text-slate-400">$21.00</del></p>
+                                    <ul class="font-medium text-amber-400 list-none">
+                                        <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                        <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                        <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                        <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                        <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div><!--end content-->
+                    </div>
+
+                    <div class="tiny-slide">
+                        <div class="group m-2">
+                            <div
+                                class="relative overflow-hidden shadow-sm dark:shadow-gray-800 group-hover:shadow-lg group-hover:dark:shadow-gray-800 rounded-md duration-500">
+                                <img src="assets/images/grocery/items/iD-Fresh-Idli-Dosa-Batter.jpg"
+                                    class="group-hover:scale-110 duration-500" alt="">
+
+                                <div class="absolute -bottom-20 group-hover:bottom-3 inset-s-3 inset-e-3 duration-500">
+                                    <a href="shop-cart.html"
+                                        class="py-2 px-5 inline-block font-semibold tracking-wide align-middle duration-500 text-base text-center bg-slate-900 text-white w-full rounded-md">Add
+                                        to Cart</a>
+                                </div>
+
+                                <ul
+                                    class="list-none absolute top-2.5 inset-e-4 opacity-0 group-hover:opacity-100 duration-500 space-y-1">
+                                    <li><a href="javascript:void(0)"
+                                            class="size-10 inline-flex items-center justify-center tracking-wide align-middle duration-500 text-center rounded-full bg-white text-slate-900 hover:bg-slate-900 hover:text-white shadow"><i
+                                                class="ri-heart-line"></i></a></li>
+                                    <li class="mt-1"><a href="product-detail-one.html"
+                                            class="size-10 inline-flex items-center justify-center tracking-wide align-middle duration-500 text-center rounded-full bg-white text-slate-900 hover:bg-slate-900 hover:text-white shadow"><i
+                                                class="ri-eye-line"></i></a></li>
+                                    <li class="mt-1"><a href="javascript:void(0)"
+                                            class="size-10 inline-flex items-center justify-center tracking-wide align-middle duration-500 text-center rounded-full bg-white text-slate-900 hover:bg-slate-900 hover:text-white shadow"><i
+                                                class="ri-bookmark-line"></i></a></li>
+                                </ul>
+                            </div>
+
+                            <div class="mt-4">
+                                <a href="product-detail-one.html" class="hover:text-primary text-lg font-medium">Idli
+                                    Dosa Batter</a>
+                                <div class="flex justify-between items-center mt-1">
+                                    <p>$16.00 <del class="text-slate-400">$21.00</del></p>
+                                    <ul class="font-medium text-amber-400 list-none">
+                                        <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                        <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                        <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                        <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                        <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div><!--end content-->
+                    </div>
+
+                    <div class="tiny-slide">
+                        <div class="group m-2">
+                            <div
+                                class="relative overflow-hidden shadow-sm dark:shadow-gray-800 group-hover:shadow-lg group-hover:dark:shadow-gray-800 rounded-md duration-500">
+                                <img src="assets/images/grocery/items/Nestle-EveryDay-Dairy-Whitener.jpg"
+                                    class="group-hover:scale-110 duration-500" alt="">
+
+                                <div class="absolute -bottom-20 group-hover:bottom-3 inset-s-3 inset-e-3 duration-500">
+                                    <a href="shop-cart.html"
+                                        class="py-2 px-5 inline-block font-semibold tracking-wide align-middle duration-500 text-base text-center bg-slate-900 text-white w-full rounded-md">Add
+                                        to Cart</a>
+                                </div>
+
+                                <ul
+                                    class="list-none absolute top-2.5 inset-e-4 opacity-0 group-hover:opacity-100 duration-500 space-y-1">
+                                    <li><a href="javascript:void(0)"
+                                            class="size-10 inline-flex items-center justify-center tracking-wide align-middle duration-500 text-center rounded-full bg-white text-slate-900 hover:bg-slate-900 hover:text-white shadow"><i
+                                                class="ri-heart-line"></i></a></li>
+                                    <li class="mt-1"><a href="product-detail-one.html"
+                                            class="size-10 inline-flex items-center justify-center tracking-wide align-middle duration-500 text-center rounded-full bg-white text-slate-900 hover:bg-slate-900 hover:text-white shadow"><i
+                                                class="ri-eye-line"></i></a></li>
+                                    <li class="mt-1"><a href="javascript:void(0)"
+                                            class="size-10 inline-flex items-center justify-center tracking-wide align-middle duration-500 text-center rounded-full bg-white text-slate-900 hover:bg-slate-900 hover:text-white shadow"><i
+                                                class="ri-bookmark-line"></i></a></li>
+                                </ul>
+                            </div>
+
+                            <div class="mt-4">
+                                <a href="product-detail-one.html" class="hover:text-primary text-lg font-medium">Nestle
+                                    EveryDay White</a>
+                                <div class="flex justify-between items-center mt-1">
+                                    <p>$16.00 <del class="text-slate-400">$21.00</del></p>
+                                    <ul class="font-medium text-amber-400 list-none">
+                                        <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                        <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                        <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                        <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                        <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div><!--end content-->
+                    </div>
+
+                    <div class="tiny-slide">
+                        <div class="group m-2">
+                            <div
+                                class="relative overflow-hidden shadow-sm dark:shadow-gray-800 group-hover:shadow-lg group-hover:dark:shadow-gray-800 rounded-md duration-500">
+                                <img src="assets/images/grocery/items/Sofit-Chocolate-Soy-Milk.jpg"
+                                    class="group-hover:scale-110 duration-500" alt="">
+
+                                <div class="absolute -bottom-20 group-hover:bottom-3 inset-s-3 inset-e-3 duration-500">
+                                    <a href="shop-cart.html"
+                                        class="py-2 px-5 inline-block font-semibold tracking-wide align-middle duration-500 text-base text-center bg-slate-900 text-white w-full rounded-md">Add
+                                        to Cart</a>
+                                </div>
+
+                                <ul
+                                    class="list-none absolute top-2.5 inset-e-4 opacity-0 group-hover:opacity-100 duration-500 space-y-1">
+                                    <li><a href="javascript:void(0)"
+                                            class="size-10 inline-flex items-center justify-center tracking-wide align-middle duration-500 text-center rounded-full bg-white text-slate-900 hover:bg-slate-900 hover:text-white shadow"><i
+                                                class="ri-heart-line"></i></a></li>
+                                    <li class="mt-1"><a href="product-detail-one.html"
+                                            class="size-10 inline-flex items-center justify-center tracking-wide align-middle duration-500 text-center rounded-full bg-white text-slate-900 hover:bg-slate-900 hover:text-white shadow"><i
+                                                class="ri-eye-line"></i></a></li>
+                                    <li class="mt-1"><a href="javascript:void(0)"
+                                            class="size-10 inline-flex items-center justify-center tracking-wide align-middle duration-500 text-center rounded-full bg-white text-slate-900 hover:bg-slate-900 hover:text-white shadow"><i
+                                                class="ri-bookmark-line"></i></a></li>
+                                </ul>
+                            </div>
+
+                            <div class="mt-4">
+                                <a href="product-detail-one.html" class="hover:text-primary text-lg font-medium">Sofit
+                                    Chocolate Soy Milk</a>
+                                <div class="flex justify-between items-center mt-1">
+                                    <p>$16.00 <del class="text-slate-400">$21.00</del></p>
+                                    <ul class="font-medium text-amber-400 list-none">
+                                        <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                        <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                        <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                        <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                        <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div><!--end content-->
+                    </div>
+
+                    <div class="tiny-slide">
+                        <div class="group m-2">
+                            <div
+                                class="relative overflow-hidden shadow-sm dark:shadow-gray-800 group-hover:shadow-lg group-hover:dark:shadow-gray-800 rounded-md duration-500">
+                                <img src="assets/images/grocery/items/The-Health-Factory-Rich-Vanilla-Mini-Cakes-Zero-Maida.jpg"
+                                    class="group-hover:scale-110 duration-500" alt="">
+
+                                <div class="absolute -bottom-20 group-hover:bottom-3 inset-s-3 inset-e-3 duration-500">
+                                    <a href="shop-cart.html"
+                                        class="py-2 px-5 inline-block font-semibold tracking-wide align-middle duration-500 text-base text-center bg-slate-900 text-white w-full rounded-md">Add
+                                        to Cart</a>
+                                </div>
+
+                                <ul
+                                    class="list-none absolute top-2.5 inset-e-4 opacity-0 group-hover:opacity-100 duration-500 space-y-1">
+                                    <li><a href="javascript:void(0)"
+                                            class="size-10 inline-flex items-center justify-center tracking-wide align-middle duration-500 text-center rounded-full bg-white text-slate-900 hover:bg-slate-900 hover:text-white shadow"><i
+                                                class="ri-heart-line"></i></a></li>
+                                    <li class="mt-1"><a href="product-detail-one.html"
+                                            class="size-10 inline-flex items-center justify-center tracking-wide align-middle duration-500 text-center rounded-full bg-white text-slate-900 hover:bg-slate-900 hover:text-white shadow"><i
+                                                class="ri-eye-line"></i></a></li>
+                                    <li class="mt-1"><a href="javascript:void(0)"
+                                            class="size-10 inline-flex items-center justify-center tracking-wide align-middle duration-500 text-center rounded-full bg-white text-slate-900 hover:bg-slate-900 hover:text-white shadow"><i
+                                                class="ri-bookmark-line"></i></a></li>
+                                </ul>
+                            </div>
+
+                            <div class="mt-4">
+                                <a href="product-detail-one.html" class="hover:text-primary text-lg font-medium">Vanilla
+                                    Mini Cakes</a>
+                                <div class="flex justify-between items-center mt-1">
+                                    <p>$16.00 <del class="text-slate-400">$21.00</del></p>
+                                    <ul class="font-medium text-amber-400 list-none">
+                                        <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                        <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                        <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                        <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                        <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div><!--end content-->
+                    </div>
+
+                    <div class="tiny-slide">
+                        <div class="group m-2">
+                            <div
+                                class="relative overflow-hidden shadow-sm dark:shadow-gray-800 group-hover:shadow-lg group-hover:dark:shadow-gray-800 rounded-md duration-500">
+                                <img src="assets/images/grocery/items/The-Health-Factory-Zero-Maida-Whole-Wheat-Bread-Clean-Label-Not-Brown.jpg"
+                                    class="group-hover:scale-110 duration-500" alt="">
+
+                                <div class="absolute -bottom-20 group-hover:bottom-3 inset-s-3 inset-e-3 duration-500">
+                                    <a href="shop-cart.html"
+                                        class="py-2 px-5 inline-block font-semibold tracking-wide align-middle duration-500 text-base text-center bg-slate-900 text-white w-full rounded-md">Add
+                                        to Cart</a>
+                                </div>
+
+                                <ul
+                                    class="list-none absolute top-2.5 inset-e-4 opacity-0 group-hover:opacity-100 duration-500 space-y-1">
+                                    <li><a href="javascript:void(0)"
+                                            class="size-10 inline-flex items-center justify-center tracking-wide align-middle duration-500 text-center rounded-full bg-white text-slate-900 hover:bg-slate-900 hover:text-white shadow"><i
+                                                class="ri-heart-line"></i></a></li>
+                                    <li class="mt-1"><a href="product-detail-one.html"
+                                            class="size-10 inline-flex items-center justify-center tracking-wide align-middle duration-500 text-center rounded-full bg-white text-slate-900 hover:bg-slate-900 hover:text-white shadow"><i
+                                                class="ri-eye-line"></i></a></li>
+                                    <li class="mt-1"><a href="javascript:void(0)"
+                                            class="size-10 inline-flex items-center justify-center tracking-wide align-middle duration-500 text-center rounded-full bg-white text-slate-900 hover:bg-slate-900 hover:text-white shadow"><i
+                                                class="ri-bookmark-line"></i></a></li>
+                                </ul>
+                            </div>
+
+                            <div class="mt-4">
+                                <a href="product-detail-one.html" class="hover:text-primary text-lg font-medium">Whole
+                                    Wheat Bread</a>
+                                <div class="flex justify-between items-center mt-1">
+                                    <p>$16.00 <del class="text-slate-400">$21.00</del></p>
+                                    <ul class="font-medium text-amber-400 list-none">
+                                        <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                        <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                        <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                        <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                        <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div><!--end content-->
+                    </div>
+
+                    <div class="tiny-slide">
+                        <div class="group m-2">
+                            <div
+                                class="relative overflow-hidden shadow-sm dark:shadow-gray-800 group-hover:shadow-lg group-hover:dark:shadow-gray-800 rounded-md duration-500">
+                                <img src="assets/images/grocery/items/Red-Bull-Energy-Drink-Ready-to-Drink-Beverage.jpg"
+                                    class="group-hover:scale-110 duration-500" alt="">
+
+                                <div class="absolute -bottom-20 group-hover:bottom-3 inset-s-3 inset-e-3 duration-500">
+                                    <a href="shop-cart.html"
+                                        class="py-2 px-5 inline-block font-semibold tracking-wide align-middle duration-500 text-base text-center bg-slate-900 text-white w-full rounded-md">Add
+                                        to Cart</a>
+                                </div>
+
+                                <ul
+                                    class="list-none absolute top-2.5 inset-e-4 opacity-0 group-hover:opacity-100 duration-500 space-y-1">
+                                    <li><a href="javascript:void(0)"
+                                            class="size-10 inline-flex items-center justify-center tracking-wide align-middle duration-500 text-center rounded-full bg-white text-slate-900 hover:bg-slate-900 hover:text-white shadow"><i
+                                                class="ri-heart-line"></i></a></li>
+                                    <li class="mt-1"><a href="product-detail-one.html"
+                                            class="size-10 inline-flex items-center justify-center tracking-wide align-middle duration-500 text-center rounded-full bg-white text-slate-900 hover:bg-slate-900 hover:text-white shadow"><i
+                                                class="ri-eye-line"></i></a></li>
+                                    <li class="mt-1"><a href="javascript:void(0)"
+                                            class="size-10 inline-flex items-center justify-center tracking-wide align-middle duration-500 text-center rounded-full bg-white text-slate-900 hover:bg-slate-900 hover:text-white shadow"><i
+                                                class="ri-bookmark-line"></i></a></li>
+                                </ul>
+                            </div>
+
+                            <div class="mt-4">
+                                <a href="product-detail-one.html" class="hover:text-primary text-lg font-medium">Red
+                                    Bull Energy Drink</a>
+                                <div class="flex justify-between items-center mt-1">
+                                    <p>$16.00 <del class="text-slate-400">$21.00</del></p>
+                                    <ul class="font-medium text-amber-400 list-none">
+                                        <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                        <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                        <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                        <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                        <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div><!--end content-->
+                    </div>
+
+                    <div class="tiny-slide">
+                        <div class="group m-2">
+                            <div
+                                class="relative overflow-hidden shadow-sm dark:shadow-gray-800 group-hover:shadow-lg group-hover:dark:shadow-gray-800 rounded-md duration-500">
+                                <img src="assets/images/grocery/items/Schweppes-Indian-Tonic-Water-Refreshing.jpg"
+                                    class="group-hover:scale-110 duration-500" alt="">
+
+                                <div class="absolute -bottom-20 group-hover:bottom-3 inset-s-3 inset-e-3 duration-500">
+                                    <a href="shop-cart.html"
+                                        class="py-2 px-5 inline-block font-semibold tracking-wide align-middle duration-500 text-base text-center bg-slate-900 text-white w-full rounded-md">Add
+                                        to Cart</a>
+                                </div>
+
+                                <ul
+                                    class="list-none absolute top-2.5 inset-e-4 opacity-0 group-hover:opacity-100 duration-500 space-y-1">
+                                    <li><a href="javascript:void(0)"
+                                            class="size-10 inline-flex items-center justify-center tracking-wide align-middle duration-500 text-center rounded-full bg-white text-slate-900 hover:bg-slate-900 hover:text-white shadow"><i
+                                                class="ri-heart-line"></i></a></li>
+                                    <li class="mt-1"><a href="product-detail-one.html"
+                                            class="size-10 inline-flex items-center justify-center tracking-wide align-middle duration-500 text-center rounded-full bg-white text-slate-900 hover:bg-slate-900 hover:text-white shadow"><i
+                                                class="ri-eye-line"></i></a></li>
+                                    <li class="mt-1"><a href="javascript:void(0)"
+                                            class="size-10 inline-flex items-center justify-center tracking-wide align-middle duration-500 text-center rounded-full bg-white text-slate-900 hover:bg-slate-900 hover:text-white shadow"><i
+                                                class="ri-bookmark-line"></i></a></li>
+                                </ul>
+                            </div>
+
+                            <div class="mt-4">
+                                <a href="product-detail-one.html"
+                                    class="hover:text-primary text-lg font-medium">Schweppes Tonic Water</a>
+                                <div class="flex justify-between items-center mt-1">
+                                    <p>$16.00 <del class="text-slate-400">$21.00</del></p>
+                                    <ul class="font-medium text-amber-400 list-none">
+                                        <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                        <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                        <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                        <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                        <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div><!--end content-->
+                    </div>
+                </div>
+            </div><!--end grid-->
+
+            <div class="grid grid-cols-1">
+                <div class="text-center mt-6 md:hidden block">
+                    <a href="shop-grid.html" class="text-slate-400 hover:text-primary">See More Items <i
+                            class="ri-arrow-right-s-line"></i></a>
+                </div>
+            </div>
+        </div><!--end container-->
+
+        <div class="container-fluid relative mt-16">
+            <div class="grid grid-cols-1">
+                <div
+                    class="relative overflow-hidden py-24 px-4 md:px-10 bg-primary bg-[url('../../assets/images/hero/bg3.png')] bg-center bg-no-repeat bg-cover">
+                    <div
+                        class="absolute inset-0 bg-[url('../../assets/images/hero/bg-shape.png')] bg-center bg-no-repeat bg-cover">
+                    </div>
+                    <div class="grid grid-cols-1 justify-center text-center relative z-1">
+                        <h3 class="text-4xl leading-normal tracking-wide font-bold text-white">End of Season Clearance
+                            <br> Sale upto 30%</h3>
+                        <div id="countdown" class="mt-6">
+                            <ul class="count-down list-none inline-block space-x-1">
+                                <li id="days"
+                                    class="text-[28px] leading-18 size-20 font-medium rounded-md shadow-sm shadow-gray-100 inline-block text-center text-white">
+                                </li>
+                                <li id="hours"
+                                    class="text-[28px] leading-18 size-20 font-medium rounded-md shadow-sm shadow-gray-100 inline-block text-center text-white">
+                                </li>
+                                <li id="mins"
+                                    class="text-[28px] leading-18 size-20 font-medium rounded-md shadow-sm shadow-gray-100 inline-block text-center text-white">
+                                </li>
+                                <li id="secs"
+                                    class="text-[28px] leading-18 size-20 font-medium rounded-md shadow-sm shadow-gray-100 inline-block text-center text-white">
+                                </li>
+                                <li id="end" class="h1"></li>
+                            </ul>
+                        </div>
+                        <div class="mt-4">
+                            <a href="sale.html"
+                                class="py-2 px-5 inline-block font-semibold tracking-wide align-middle text-center bg-white text-primary rounded-md"><i
+                                    class="ri-shopping-cart-line"></i> Shop Now</a>
+                        </div>
+                    </div><!--end grid-->
+                </div>
+            </div>
+        </div><!--end container-->
+
+        <div class="container relative mt-16">
+            <div class="grid grid-cols-1 justify-center text-center mb-6">
+                <h5 class="font-semibold text-3xl leading-normal mb-4">Grocery Items</h5>
+                <p class="text-slate-400 max-w-xl mx-auto">Shop the latest products from the most popular collections
+                </p>
+            </div><!--end grid-->
+
+            <div class="grid xl:grid-cols-5 lg:grid-cols-4 md:grid-cols-3 sm:grid-cols-2 grid-cols-1 pt-6 gap-6">
+                <div class="group">
+                    <div
+                        class="relative overflow-hidden shadow-sm dark:shadow-gray-800 group-hover:shadow-lg group-hover:dark:shadow-gray-800 rounded-md duration-500">
+                        <img src="assets/images/grocery/items/Abhi-Vit-D3-White-Eggs-With-Immunity-Boosters.jpg"
+                            class="group-hover:scale-110 duration-500" alt="">
+
+                        <div class="absolute -bottom-20 group-hover:bottom-3 inset-s-3 inset-e-3 duration-500">
+                            <a href="shop-cart.html"
+                                class="py-2 px-5 inline-block font-semibold tracking-wide align-middle duration-500 text-base text-center bg-slate-900 text-white w-full rounded-md">Add
+                                to Cart</a>
+                        </div>
+
+                        <ul
+                            class="list-none absolute top-2.5 inset-e-4 opacity-0 group-hover:opacity-100 duration-500 space-y-1">
+                            <li><a href="javascript:void(0)"
+                                    class="size-10 inline-flex items-center justify-center tracking-wide align-middle duration-500 text-center rounded-full bg-white text-slate-900 hover:bg-slate-900 hover:text-white shadow"><i
+                                        class="ri-heart-line"></i></a></li>
+                            <li class="mt-1"><a href="product-detail-one.html"
+                                    class="size-10 inline-flex items-center justify-center tracking-wide align-middle duration-500 text-center rounded-full bg-white text-slate-900 hover:bg-slate-900 hover:text-white shadow"><i
+                                        class="ri-eye-line"></i></a></li>
+                            <li class="mt-1"><a href="javascript:void(0)"
+                                    class="size-10 inline-flex items-center justify-center tracking-wide align-middle duration-500 text-center rounded-full bg-white text-slate-900 hover:bg-slate-900 hover:text-white shadow"><i
+                                        class="ri-bookmark-line"></i></a></li>
+                        </ul>
+                    </div>
+
+                    <div class="mt-4">
+                        <a href="product-detail-one.html" class="hover:text-primary text-lg font-medium">White Eggs</a>
+                        <div class="flex justify-between items-center mt-1">
+                            <p>$16.00 <del class="text-slate-400">$21.00</del></p>
+                            <ul class="font-medium text-amber-400 list-none">
+                                <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                <li class="inline"><i class="ri-star-s-fill"></i></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div><!--end content-->
+
+                <div class="group">
+                    <div
+                        class="relative overflow-hidden shadow-sm dark:shadow-gray-800 group-hover:shadow-lg group-hover:dark:shadow-gray-800 rounded-md duration-500">
+                        <img src="assets/images/grocery/items/Cadbury-Bournville-Rich-Cocoa-70-Dark-Chocolate-Bar.jpg"
+                            class="group-hover:scale-110 duration-500" alt="">
+
+                        <div class="absolute -bottom-20 group-hover:bottom-3 inset-s-3 inset-e-3 duration-500">
+                            <a href="shop-cart.html"
+                                class="py-2 px-5 inline-block font-semibold tracking-wide align-middle duration-500 text-base text-center bg-slate-900 text-white w-full rounded-md">Add
+                                to Cart</a>
+                        </div>
+
+                        <ul
+                            class="list-none absolute top-2.5 inset-e-4 opacity-0 group-hover:opacity-100 duration-500 space-y-1">
+                            <li><a href="javascript:void(0)"
+                                    class="size-10 inline-flex items-center justify-center tracking-wide align-middle duration-500 text-center rounded-full bg-white text-slate-900 hover:bg-slate-900 hover:text-white shadow"><i
+                                        class="ri-heart-line"></i></a></li>
+                            <li class="mt-1"><a href="product-detail-one.html"
+                                    class="size-10 inline-flex items-center justify-center tracking-wide align-middle duration-500 text-center rounded-full bg-white text-slate-900 hover:bg-slate-900 hover:text-white shadow"><i
+                                        class="ri-eye-line"></i></a></li>
+                            <li class="mt-1"><a href="javascript:void(0)"
+                                    class="size-10 inline-flex items-center justify-center tracking-wide align-middle duration-500 text-center rounded-full bg-white text-slate-900 hover:bg-slate-900 hover:text-white shadow"><i
+                                        class="ri-bookmark-line"></i></a></li>
+                        </ul>
+                    </div>
+
+                    <div class="mt-4">
+                        <a href="product-detail-one.html" class="hover:text-primary text-lg font-medium">Cadbury
+                            Bournville</a>
+                        <div class="flex justify-between items-center mt-1">
+                            <p>$16.00 <del class="text-slate-400">$21.00</del></p>
+                            <ul class="font-medium text-amber-400 list-none">
+                                <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                <li class="inline"><i class="ri-star-s-fill"></i></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div><!--end content-->
+
+                <div class="group">
+                    <div
+                        class="relative overflow-hidden shadow-sm dark:shadow-gray-800 group-hover:shadow-lg group-hover:dark:shadow-gray-800 rounded-md duration-500">
+                        <img src="assets/images/grocery/items/Cadbury-Dairy-Milk-Silk-Chocolate-Bar.jpg"
+                            class="group-hover:scale-110 duration-500" alt="">
+
+                        <div class="absolute -bottom-20 group-hover:bottom-3 inset-s-3 inset-e-3 duration-500">
+                            <a href="shop-cart.html"
+                                class="py-2 px-5 inline-block font-semibold tracking-wide align-middle duration-500 text-base text-center bg-slate-900 text-white w-full rounded-md">Add
+                                to Cart</a>
+                        </div>
+
+                        <ul
+                            class="list-none absolute top-2.5 inset-e-4 opacity-0 group-hover:opacity-100 duration-500 space-y-1">
+                            <li><a href="javascript:void(0)"
+                                    class="size-10 inline-flex items-center justify-center tracking-wide align-middle duration-500 text-center rounded-full bg-white text-slate-900 hover:bg-slate-900 hover:text-white shadow"><i
+                                        class="ri-heart-line"></i></a></li>
+                            <li class="mt-1"><a href="product-detail-one.html"
+                                    class="size-10 inline-flex items-center justify-center tracking-wide align-middle duration-500 text-center rounded-full bg-white text-slate-900 hover:bg-slate-900 hover:text-white shadow"><i
+                                        class="ri-eye-line"></i></a></li>
+                            <li class="mt-1"><a href="javascript:void(0)"
+                                    class="size-10 inline-flex items-center justify-center tracking-wide align-middle duration-500 text-center rounded-full bg-white text-slate-900 hover:bg-slate-900 hover:text-white shadow"><i
+                                        class="ri-bookmark-line"></i></a></li>
+                        </ul>
+                    </div>
+
+                    <div class="mt-4">
+                        <a href="product-detail-one.html" class="hover:text-primary text-lg font-medium">Cadbury Dairy
+                            Milk Silk</a>
+                        <div class="flex justify-between items-center mt-1">
+                            <p>$16.00 <del class="text-slate-400">$21.00</del></p>
+                            <ul class="font-medium text-amber-400 list-none">
+                                <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                <li class="inline"><i class="ri-star-s-fill"></i></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div><!--end content-->
+
+                <div class="group">
+                    <div
+                        class="relative overflow-hidden shadow-sm dark:shadow-gray-800 group-hover:shadow-lg group-hover:dark:shadow-gray-800 rounded-md duration-500">
+                        <img src="assets/images/grocery/items/Coca-Cola-Zero-Sugar-Soft-Drink-Can-Fizzy-Refreshing.jpg"
+                            class="group-hover:scale-110 duration-500" alt="">
+
+                        <div class="absolute -bottom-20 group-hover:bottom-3 inset-s-3 inset-e-3 duration-500">
+                            <a href="shop-cart.html"
+                                class="py-2 px-5 inline-block font-semibold tracking-wide align-middle duration-500 text-base text-center bg-slate-900 text-white w-full rounded-md">Add
+                                to Cart</a>
+                        </div>
+
+                        <ul
+                            class="list-none absolute top-2.5 inset-e-4 opacity-0 group-hover:opacity-100 duration-500 space-y-1">
+                            <li><a href="javascript:void(0)"
+                                    class="size-10 inline-flex items-center justify-center tracking-wide align-middle duration-500 text-center rounded-full bg-white text-slate-900 hover:bg-slate-900 hover:text-white shadow"><i
+                                        class="ri-heart-line"></i></a></li>
+                            <li class="mt-1"><a href="product-detail-one.html"
+                                    class="size-10 inline-flex items-center justify-center tracking-wide align-middle duration-500 text-center rounded-full bg-white text-slate-900 hover:bg-slate-900 hover:text-white shadow"><i
+                                        class="ri-eye-line"></i></a></li>
+                            <li class="mt-1"><a href="javascript:void(0)"
+                                    class="size-10 inline-flex items-center justify-center tracking-wide align-middle duration-500 text-center rounded-full bg-white text-slate-900 hover:bg-slate-900 hover:text-white shadow"><i
+                                        class="ri-bookmark-line"></i></a></li>
+                        </ul>
+                    </div>
+
+                    <div class="mt-4">
+                        <a href="product-detail-one.html" class="hover:text-primary text-lg font-medium">Coca Cola Zero
+                            Sugar</a>
+                        <div class="flex justify-between items-center mt-1">
+                            <p>$16.00 <del class="text-slate-400">$21.00</del></p>
+                            <ul class="font-medium text-amber-400 list-none">
+                                <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                <li class="inline"><i class="ri-star-s-fill"></i></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div><!--end content-->
+
+                <div class="group">
+                    <div
+                        class="relative overflow-hidden shadow-sm dark:shadow-gray-800 group-hover:shadow-lg group-hover:dark:shadow-gray-800 rounded-md duration-500">
+                        <img src="assets/images/grocery/items/Farm2Home-Fresh-White-Eggs.jpg"
+                            class="group-hover:scale-110 duration-500" alt="">
+
+                        <div class="absolute -bottom-20 group-hover:bottom-3 inset-s-3 inset-e-3 duration-500">
+                            <a href="shop-cart.html"
+                                class="py-2 px-5 inline-block font-semibold tracking-wide align-middle duration-500 text-base text-center bg-slate-900 text-white w-full rounded-md">Add
+                                to Cart</a>
+                        </div>
+
+                        <ul
+                            class="list-none absolute top-2.5 inset-e-4 opacity-0 group-hover:opacity-100 duration-500 space-y-1">
+                            <li><a href="javascript:void(0)"
+                                    class="size-10 inline-flex items-center justify-center tracking-wide align-middle duration-500 text-center rounded-full bg-white text-slate-900 hover:bg-slate-900 hover:text-white shadow"><i
+                                        class="ri-heart-line"></i></a></li>
+                            <li class="mt-1"><a href="product-detail-one.html"
+                                    class="size-10 inline-flex items-center justify-center tracking-wide align-middle duration-500 text-center rounded-full bg-white text-slate-900 hover:bg-slate-900 hover:text-white shadow"><i
+                                        class="ri-eye-line"></i></a></li>
+                            <li class="mt-1"><a href="javascript:void(0)"
+                                    class="size-10 inline-flex items-center justify-center tracking-wide align-middle duration-500 text-center rounded-full bg-white text-slate-900 hover:bg-slate-900 hover:text-white shadow"><i
+                                        class="ri-bookmark-line"></i></a></li>
+                        </ul>
+                    </div>
+
+                    <div class="mt-4">
+                        <a href="product-detail-one.html" class="hover:text-primary text-lg font-medium">Fresh White
+                            Eggs</a>
+                        <div class="flex justify-between items-center mt-1">
+                            <p>$16.00 <del class="text-slate-400">$21.00</del></p>
+                            <ul class="font-medium text-amber-400 list-none">
+                                <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                <li class="inline"><i class="ri-star-s-fill"></i></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div><!--end content-->
+
+                <div class="group">
+                    <div
+                        class="relative overflow-hidden shadow-sm dark:shadow-gray-800 group-hover:shadow-lg group-hover:dark:shadow-gray-800 rounded-md duration-500">
+                        <img src="assets/images/grocery/items/Ferrero-Rocher-Premium-Chocolates-Gift-Pack.jpg"
+                            class="group-hover:scale-110 duration-500" alt="">
+
+                        <div class="absolute -bottom-20 group-hover:bottom-3 inset-s-3 inset-e-3 duration-500">
+                            <a href="shop-cart.html"
+                                class="py-2 px-5 inline-block font-semibold tracking-wide align-middle duration-500 text-base text-center bg-slate-900 text-white w-full rounded-md">Add
+                                to Cart</a>
+                        </div>
+
+                        <ul
+                            class="list-none absolute top-2.5 inset-e-4 opacity-0 group-hover:opacity-100 duration-500 space-y-1">
+                            <li><a href="javascript:void(0)"
+                                    class="size-10 inline-flex items-center justify-center tracking-wide align-middle duration-500 text-center rounded-full bg-white text-slate-900 hover:bg-slate-900 hover:text-white shadow"><i
+                                        class="ri-heart-line"></i></a></li>
+                            <li class="mt-1"><a href="product-detail-one.html"
+                                    class="size-10 inline-flex items-center justify-center tracking-wide align-middle duration-500 text-center rounded-full bg-white text-slate-900 hover:bg-slate-900 hover:text-white shadow"><i
+                                        class="ri-eye-line"></i></a></li>
+                            <li class="mt-1"><a href="javascript:void(0)"
+                                    class="size-10 inline-flex items-center justify-center tracking-wide align-middle duration-500 text-center rounded-full bg-white text-slate-900 hover:bg-slate-900 hover:text-white shadow"><i
+                                        class="ri-bookmark-line"></i></a></li>
+                        </ul>
+                    </div>
+
+                    <div class="mt-4">
+                        <a href="product-detail-one.html" class="hover:text-primary text-lg font-medium">Ferrero
+                            Rocher</a>
+                        <div class="flex justify-between items-center mt-1">
+                            <p>$16.00 <del class="text-slate-400">$21.00</del></p>
+                            <ul class="font-medium text-amber-400 list-none">
+                                <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                <li class="inline"><i class="ri-star-s-fill"></i></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div><!--end content-->
+
+                <div class="group">
+                    <div
+                        class="relative overflow-hidden shadow-sm dark:shadow-gray-800 group-hover:shadow-lg group-hover:dark:shadow-gray-800 rounded-md duration-500">
+                        <img src="assets/images/grocery/items/Fortune-Chakki-Fresh-Atta.jpg"
+                            class="group-hover:scale-110 duration-500" alt="">
+
+                        <div class="absolute -bottom-20 group-hover:bottom-3 inset-s-3 inset-e-3 duration-500">
+                            <a href="shop-cart.html"
+                                class="py-2 px-5 inline-block font-semibold tracking-wide align-middle duration-500 text-base text-center bg-slate-900 text-white w-full rounded-md">Add
+                                to Cart</a>
+                        </div>
+
+                        <ul
+                            class="list-none absolute top-2.5 inset-e-4 opacity-0 group-hover:opacity-100 duration-500 space-y-1">
+                            <li><a href="javascript:void(0)"
+                                    class="size-10 inline-flex items-center justify-center tracking-wide align-middle duration-500 text-center rounded-full bg-white text-slate-900 hover:bg-slate-900 hover:text-white shadow"><i
+                                        class="ri-heart-line"></i></a></li>
+                            <li class="mt-1"><a href="product-detail-one.html"
+                                    class="size-10 inline-flex items-center justify-center tracking-wide align-middle duration-500 text-center rounded-full bg-white text-slate-900 hover:bg-slate-900 hover:text-white shadow"><i
+                                        class="ri-eye-line"></i></a></li>
+                            <li class="mt-1"><a href="javascript:void(0)"
+                                    class="size-10 inline-flex items-center justify-center tracking-wide align-middle duration-500 text-center rounded-full bg-white text-slate-900 hover:bg-slate-900 hover:text-white shadow"><i
+                                        class="ri-bookmark-line"></i></a></li>
+                        </ul>
+                    </div>
+
+                    <div class="mt-4">
+                        <a href="product-detail-one.html" class="hover:text-primary text-lg font-medium">Fortune Chakki
+                            Atta</a>
+                        <div class="flex justify-between items-center mt-1">
+                            <p>$16.00 <del class="text-slate-400">$21.00</del></p>
+                            <ul class="font-medium text-amber-400 list-none">
+                                <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                <li class="inline"><i class="ri-star-s-fill"></i></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div><!--end content-->
+
+                <div class="group">
+                    <div
+                        class="relative overflow-hidden shadow-sm dark:shadow-gray-800 group-hover:shadow-lg group-hover:dark:shadow-gray-800 rounded-md duration-500">
+                        <img src="assets/images/grocery/items/Fortune-Sunlite-Refined-Sunflower-Oil-Jar.jpg"
+                            class="group-hover:scale-110 duration-500" alt="">
+
+                        <div class="absolute -bottom-20 group-hover:bottom-3 inset-s-3 inset-e-3 duration-500">
+                            <a href="shop-cart.html"
+                                class="py-2 px-5 inline-block font-semibold tracking-wide align-middle duration-500 text-base text-center bg-slate-900 text-white w-full rounded-md">Add
+                                to Cart</a>
+                        </div>
+
+                        <ul
+                            class="list-none absolute top-2.5 inset-e-4 opacity-0 group-hover:opacity-100 duration-500 space-y-1">
+                            <li><a href="javascript:void(0)"
+                                    class="size-10 inline-flex items-center justify-center tracking-wide align-middle duration-500 text-center rounded-full bg-white text-slate-900 hover:bg-slate-900 hover:text-white shadow"><i
+                                        class="ri-heart-line"></i></a></li>
+                            <li class="mt-1"><a href="product-detail-one.html"
+                                    class="size-10 inline-flex items-center justify-center tracking-wide align-middle duration-500 text-center rounded-full bg-white text-slate-900 hover:bg-slate-900 hover:text-white shadow"><i
+                                        class="ri-eye-line"></i></a></li>
+                            <li class="mt-1"><a href="javascript:void(0)"
+                                    class="size-10 inline-flex items-center justify-center tracking-wide align-middle duration-500 text-center rounded-full bg-white text-slate-900 hover:bg-slate-900 hover:text-white shadow"><i
+                                        class="ri-bookmark-line"></i></a></li>
+                        </ul>
+                    </div>
+
+                    <div class="mt-4">
+                        <a href="product-detail-one.html" class="hover:text-primary text-lg font-medium">Fortune
+                            Sunflower Oil</a>
+                        <div class="flex justify-between items-center mt-1">
+                            <p>$16.00 <del class="text-slate-400">$21.00</del></p>
+                            <ul class="font-medium text-amber-400 list-none">
+                                <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                <li class="inline"><i class="ri-star-s-fill"></i></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div><!--end content-->
+
+                <div class="group">
+                    <div
+                        class="relative overflow-hidden shadow-sm dark:shadow-gray-800 group-hover:shadow-lg group-hover:dark:shadow-gray-800 rounded-md duration-500">
+                        <img src="assets/images/grocery/items/Godrej-Yummiez-Real-Good-Chicken-Drumstick.jpg"
+                            class="group-hover:scale-110 duration-500" alt="">
+
+                        <div class="absolute -bottom-20 group-hover:bottom-3 inset-s-3 inset-e-3 duration-500">
+                            <a href="shop-cart.html"
+                                class="py-2 px-5 inline-block font-semibold tracking-wide align-middle duration-500 text-base text-center bg-slate-900 text-white w-full rounded-md">Add
+                                to Cart</a>
+                        </div>
+
+                        <ul
+                            class="list-none absolute top-2.5 inset-e-4 opacity-0 group-hover:opacity-100 duration-500 space-y-1">
+                            <li><a href="javascript:void(0)"
+                                    class="size-10 inline-flex items-center justify-center tracking-wide align-middle duration-500 text-center rounded-full bg-white text-slate-900 hover:bg-slate-900 hover:text-white shadow"><i
+                                        class="ri-heart-line"></i></a></li>
+                            <li class="mt-1"><a href="product-detail-one.html"
+                                    class="size-10 inline-flex items-center justify-center tracking-wide align-middle duration-500 text-center rounded-full bg-white text-slate-900 hover:bg-slate-900 hover:text-white shadow"><i
+                                        class="ri-eye-line"></i></a></li>
+                            <li class="mt-1"><a href="javascript:void(0)"
+                                    class="size-10 inline-flex items-center justify-center tracking-wide align-middle duration-500 text-center rounded-full bg-white text-slate-900 hover:bg-slate-900 hover:text-white shadow"><i
+                                        class="ri-bookmark-line"></i></a></li>
+                        </ul>
+                    </div>
+
+                    <div class="mt-4">
+                        <a href="product-detail-one.html" class="hover:text-primary text-lg font-medium">Chicken
+                            Drumstick</a>
+                        <div class="flex justify-between items-center mt-1">
+                            <p>$16.00 <del class="text-slate-400">$21.00</del></p>
+                            <ul class="font-medium text-amber-400 list-none">
+                                <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                <li class="inline"><i class="ri-star-s-fill"></i></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div><!--end content-->
+
+                <div class="group">
+                    <div
+                        class="relative overflow-hidden shadow-sm dark:shadow-gray-800 group-hover:shadow-lg group-hover:dark:shadow-gray-800 rounded-md duration-500">
+                        <img src="assets/images/grocery/items/Nestle-Classic-Rich-and-Creamy-Milk-Treat.jpg"
+                            class="group-hover:scale-110 duration-500" alt="">
+
+                        <div class="absolute -bottom-20 group-hover:bottom-3 inset-s-3 inset-e-3 duration-500">
+                            <a href="shop-cart.html"
+                                class="py-2 px-5 inline-block font-semibold tracking-wide align-middle duration-500 text-base text-center bg-slate-900 text-white w-full rounded-md">Add
+                                to Cart</a>
+                        </div>
+
+                        <ul
+                            class="list-none absolute top-2.5 inset-e-4 opacity-0 group-hover:opacity-100 duration-500 space-y-1">
+                            <li><a href="javascript:void(0)"
+                                    class="size-10 inline-flex items-center justify-center tracking-wide align-middle duration-500 text-center rounded-full bg-white text-slate-900 hover:bg-slate-900 hover:text-white shadow"><i
+                                        class="ri-heart-line"></i></a></li>
+                            <li class="mt-1"><a href="product-detail-one.html"
+                                    class="size-10 inline-flex items-center justify-center tracking-wide align-middle duration-500 text-center rounded-full bg-white text-slate-900 hover:bg-slate-900 hover:text-white shadow"><i
+                                        class="ri-eye-line"></i></a></li>
+                            <li class="mt-1"><a href="javascript:void(0)"
+                                    class="size-10 inline-flex items-center justify-center tracking-wide align-middle duration-500 text-center rounded-full bg-white text-slate-900 hover:bg-slate-900 hover:text-white shadow"><i
+                                        class="ri-bookmark-line"></i></a></li>
+                        </ul>
+                    </div>
+
+                    <div class="mt-4">
+                        <a href="product-detail-one.html" class="hover:text-primary text-lg font-medium">Nestle Milk
+                            Treat</a>
+                        <div class="flex justify-between items-center mt-1">
+                            <p>$16.00 <del class="text-slate-400">$21.00</del></p>
+                            <ul class="font-medium text-amber-400 list-none">
+                                <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                <li class="inline"><i class="ri-star-s-fill"></i></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div><!--end content-->
+
+                <div class="group">
+                    <div
+                        class="relative overflow-hidden shadow-sm dark:shadow-gray-800 group-hover:shadow-lg group-hover:dark:shadow-gray-800 rounded-md duration-500">
+                        <img src="assets/images/grocery/items/Nestle-Kitkat-4-Fingers-Choco-Coated-Wafer-Chocolate-Bar.jpg"
+                            class="group-hover:scale-110 duration-500" alt="">
+
+                        <div class="absolute -bottom-20 group-hover:bottom-3 inset-s-3 inset-e-3 duration-500">
+                            <a href="shop-cart.html"
+                                class="py-2 px-5 inline-block font-semibold tracking-wide align-middle duration-500 text-base text-center bg-slate-900 text-white w-full rounded-md">Add
+                                to Cart</a>
+                        </div>
+
+                        <ul
+                            class="list-none absolute top-2.5 inset-e-4 opacity-0 group-hover:opacity-100 duration-500 space-y-1">
+                            <li><a href="javascript:void(0)"
+                                    class="size-10 inline-flex items-center justify-center tracking-wide align-middle duration-500 text-center rounded-full bg-white text-slate-900 hover:bg-slate-900 hover:text-white shadow"><i
+                                        class="ri-heart-line"></i></a></li>
+                            <li class="mt-1"><a href="product-detail-one.html"
+                                    class="size-10 inline-flex items-center justify-center tracking-wide align-middle duration-500 text-center rounded-full bg-white text-slate-900 hover:bg-slate-900 hover:text-white shadow"><i
+                                        class="ri-eye-line"></i></a></li>
+                            <li class="mt-1"><a href="javascript:void(0)"
+                                    class="size-10 inline-flex items-center justify-center tracking-wide align-middle duration-500 text-center rounded-full bg-white text-slate-900 hover:bg-slate-900 hover:text-white shadow"><i
+                                        class="ri-bookmark-line"></i></a></li>
+                        </ul>
+                    </div>
+
+                    <div class="mt-4">
+                        <a href="product-detail-one.html" class="hover:text-primary text-lg font-medium">Nestle
+                            Kitkat</a>
+                        <div class="flex justify-between items-center mt-1">
+                            <p>$16.00 <del class="text-slate-400">$21.00</del></p>
+                            <ul class="font-medium text-amber-400 list-none">
+                                <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                <li class="inline"><i class="ri-star-s-fill"></i></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div><!--end content-->
+
+                <div class="group">
+                    <div
+                        class="relative overflow-hidden shadow-sm dark:shadow-gray-800 group-hover:shadow-lg group-hover:dark:shadow-gray-800 rounded-md duration-500">
+                        <img src="assets/images/grocery/items/O-cean-Beverages-Lychee-Flavoured-Water.jpg"
+                            class="group-hover:scale-110 duration-500" alt="">
+
+                        <div class="absolute -bottom-20 group-hover:bottom-3 inset-s-3 inset-e-3 duration-500">
+                            <a href="shop-cart.html"
+                                class="py-2 px-5 inline-block font-semibold tracking-wide align-middle duration-500 text-base text-center bg-slate-900 text-white w-full rounded-md">Add
+                                to Cart</a>
+                        </div>
+
+                        <ul
+                            class="list-none absolute top-2.5 inset-e-4 opacity-0 group-hover:opacity-100 duration-500 space-y-1">
+                            <li><a href="javascript:void(0)"
+                                    class="size-10 inline-flex items-center justify-center tracking-wide align-middle duration-500 text-center rounded-full bg-white text-slate-900 hover:bg-slate-900 hover:text-white shadow"><i
+                                        class="ri-heart-line"></i></a></li>
+                            <li class="mt-1"><a href="product-detail-one.html"
+                                    class="size-10 inline-flex items-center justify-center tracking-wide align-middle duration-500 text-center rounded-full bg-white text-slate-900 hover:bg-slate-900 hover:text-white shadow"><i
+                                        class="ri-eye-line"></i></a></li>
+                            <li class="mt-1"><a href="javascript:void(0)"
+                                    class="size-10 inline-flex items-center justify-center tracking-wide align-middle duration-500 text-center rounded-full bg-white text-slate-900 hover:bg-slate-900 hover:text-white shadow"><i
+                                        class="ri-bookmark-line"></i></a></li>
+                        </ul>
+                    </div>
+
+                    <div class="mt-4">
+                        <a href="product-detail-one.html" class="hover:text-primary text-lg font-medium">Beverages
+                            Lychee</a>
+                        <div class="flex justify-between items-center mt-1">
+                            <p>$16.00 <del class="text-slate-400">$21.00</del></p>
+                            <ul class="font-medium text-amber-400 list-none">
+                                <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                <li class="inline"><i class="ri-star-s-fill"></i></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div><!--end content-->
+
+                <div class="group">
+                    <div
+                        class="relative overflow-hidden shadow-sm dark:shadow-gray-800 group-hover:shadow-lg group-hover:dark:shadow-gray-800 rounded-md duration-500">
+                        <img src="assets/images/grocery/items/Relish-Catla-Curry-Cut-With-Head.jpg"
+                            class="group-hover:scale-110 duration-500" alt="">
+
+                        <div class="absolute -bottom-20 group-hover:bottom-3 inset-s-3 inset-e-3 duration-500">
+                            <a href="shop-cart.html"
+                                class="py-2 px-5 inline-block font-semibold tracking-wide align-middle duration-500 text-base text-center bg-slate-900 text-white w-full rounded-md">Add
+                                to Cart</a>
+                        </div>
+
+                        <ul
+                            class="list-none absolute top-2.5 inset-e-4 opacity-0 group-hover:opacity-100 duration-500 space-y-1">
+                            <li><a href="javascript:void(0)"
+                                    class="size-10 inline-flex items-center justify-center tracking-wide align-middle duration-500 text-center rounded-full bg-white text-slate-900 hover:bg-slate-900 hover:text-white shadow"><i
+                                        class="ri-heart-line"></i></a></li>
+                            <li class="mt-1"><a href="product-detail-one.html"
+                                    class="size-10 inline-flex items-center justify-center tracking-wide align-middle duration-500 text-center rounded-full bg-white text-slate-900 hover:bg-slate-900 hover:text-white shadow"><i
+                                        class="ri-eye-line"></i></a></li>
+                            <li class="mt-1"><a href="javascript:void(0)"
+                                    class="size-10 inline-flex items-center justify-center tracking-wide align-middle duration-500 text-center rounded-full bg-white text-slate-900 hover:bg-slate-900 hover:text-white shadow"><i
+                                        class="ri-bookmark-line"></i></a></li>
+                        </ul>
+                    </div>
+
+                    <div class="mt-4">
+                        <a href="product-detail-one.html" class="hover:text-primary text-lg font-medium">Relish Catla
+                            Curry</a>
+                        <div class="flex justify-between items-center mt-1">
+                            <p>$16.00 <del class="text-slate-400">$21.00</del></p>
+                            <ul class="font-medium text-amber-400 list-none">
+                                <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                <li class="inline"><i class="ri-star-s-fill"></i></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div><!--end content-->
+
+                <div class="group">
+                    <div
+                        class="relative overflow-hidden shadow-sm dark:shadow-gray-800 group-hover:shadow-lg group-hover:dark:shadow-gray-800 rounded-md duration-500">
+                        <img src="assets/images/grocery/items/Relish-Chicken-Curry-Cut-Without-Skin.jpg"
+                            class="group-hover:scale-110 duration-500" alt="">
+
+                        <div class="absolute -bottom-20 group-hover:bottom-3 inset-s-3 inset-e-3 duration-500">
+                            <a href="shop-cart.html"
+                                class="py-2 px-5 inline-block font-semibold tracking-wide align-middle duration-500 text-base text-center bg-slate-900 text-white w-full rounded-md">Add
+                                to Cart</a>
+                        </div>
+
+                        <ul
+                            class="list-none absolute top-2.5 inset-e-4 opacity-0 group-hover:opacity-100 duration-500 space-y-1">
+                            <li><a href="javascript:void(0)"
+                                    class="size-10 inline-flex items-center justify-center tracking-wide align-middle duration-500 text-center rounded-full bg-white text-slate-900 hover:bg-slate-900 hover:text-white shadow"><i
+                                        class="ri-heart-line"></i></a></li>
+                            <li class="mt-1"><a href="product-detail-one.html"
+                                    class="size-10 inline-flex items-center justify-center tracking-wide align-middle duration-500 text-center rounded-full bg-white text-slate-900 hover:bg-slate-900 hover:text-white shadow"><i
+                                        class="ri-eye-line"></i></a></li>
+                            <li class="mt-1"><a href="javascript:void(0)"
+                                    class="size-10 inline-flex items-center justify-center tracking-wide align-middle duration-500 text-center rounded-full bg-white text-slate-900 hover:bg-slate-900 hover:text-white shadow"><i
+                                        class="ri-bookmark-line"></i></a></li>
+                        </ul>
+                    </div>
+
+                    <div class="mt-4">
+                        <a href="product-detail-one.html" class="hover:text-primary text-lg font-medium">Relish Chicken
+                            Curry</a>
+                        <div class="flex justify-between items-center mt-1">
+                            <p>$16.00 <del class="text-slate-400">$21.00</del></p>
+                            <ul class="font-medium text-amber-400 list-none">
+                                <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                <li class="inline"><i class="ri-star-s-fill"></i></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div><!--end content-->
+
+                <div class="group">
+                    <div
+                        class="relative overflow-hidden shadow-sm dark:shadow-gray-800 group-hover:shadow-lg group-hover:dark:shadow-gray-800 rounded-md duration-500">
+                        <img src="assets/images/grocery/items/Relish-Chicken-Tandoori-Seekh-Kabab.jpg"
+                            class="group-hover:scale-110 duration-500" alt="">
+
+                        <div class="absolute -bottom-20 group-hover:bottom-3 inset-s-3 inset-e-3 duration-500">
+                            <a href="shop-cart.html"
+                                class="py-2 px-5 inline-block font-semibold tracking-wide align-middle duration-500 text-base text-center bg-slate-900 text-white w-full rounded-md">Add
+                                to Cart</a>
+                        </div>
+
+                        <ul
+                            class="list-none absolute top-2.5 inset-e-4 opacity-0 group-hover:opacity-100 duration-500 space-y-1">
+                            <li><a href="javascript:void(0)"
+                                    class="size-10 inline-flex items-center justify-center tracking-wide align-middle duration-500 text-center rounded-full bg-white text-slate-900 hover:bg-slate-900 hover:text-white shadow"><i
+                                        class="ri-heart-line"></i></a></li>
+                            <li class="mt-1"><a href="product-detail-one.html"
+                                    class="size-10 inline-flex items-center justify-center tracking-wide align-middle duration-500 text-center rounded-full bg-white text-slate-900 hover:bg-slate-900 hover:text-white shadow"><i
+                                        class="ri-eye-line"></i></a></li>
+                            <li class="mt-1"><a href="javascript:void(0)"
+                                    class="size-10 inline-flex items-center justify-center tracking-wide align-middle duration-500 text-center rounded-full bg-white text-slate-900 hover:bg-slate-900 hover:text-white shadow"><i
+                                        class="ri-bookmark-line"></i></a></li>
+                        </ul>
+                    </div>
+
+                    <div class="mt-4">
+                        <a href="product-detail-one.html" class="hover:text-primary text-lg font-medium">Relish Chicken
+                            Tandoori</a>
+                        <div class="flex justify-between items-center mt-1">
+                            <p>$16.00 <del class="text-slate-400">$21.00</del></p>
+                            <ul class="font-medium text-amber-400 list-none">
+                                <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                <li class="inline"><i class="ri-star-s-fill"></i></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div><!--end content-->
+            </div><!--end -->
+        </div><!--end container-->
+
+        <div class="container relative mt-16">
+            <div class="grid grid-cols-1 justify-center text-center mb-6">
+                <h5 class="font-semibold text-3xl leading-normal mb-4">Customer Reviews</h5>
+                <p class="text-slate-400 max-w-xl mx-auto">Customers love our products and we always strive to please
+                    them all.</p>
+            </div><!--end grid-->
+
+            <div class="flex justify-center relative mt-20">
+                <div class="relative lg:w-1/3 md:w-1/2 w-full">
+                    <div class="absolute -top-20 md:-inset-s-24 inset-s-0">
+                        <i class="ri-double-quotes-l text-9xl opacity-5"></i>
+                    </div>
+
+                    <div class="absolute bottom-28 md:-inset-e-24 inset-e-0">
+                        <i class="ri-double-quotes-r text-9xl opacity-5"></i>
+                    </div>
+
+                    <div class="tiny-single-item">
+                        <div class="tiny-slide">
+                            <div class="text-center">
+                                <p class="text-lg text-slate-400 italic"> " Cartzio made the processes so easy. Cartzio
+                                    instantly increased the amount of interest and ultimately saved us over $10,000. "
+                                </p>
+
+                                <div class="text-center mt-5">
+                                    <ul class="text-xl font-medium text-amber-400 list-none mb-2">
+                                        <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                        <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                        <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                        <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                        <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                    </ul>
+
+                                    <img src="assets/images/client/01.jpg"
+                                        class="h-14 w-14 rounded-full shadow-md dark:shadow-gray-700 mx-auto" alt="">
+                                    <h6 class="mt-2 font-medium">Christa Smith</h6>
+                                    <span class="text-slate-400 text-sm">Manager</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="tiny-slide">
+                            <div class="text-center">
+                                <p class="text-lg text-slate-400 italic"> " I highly recommend Cartzio as the new way to
+                                    sell your home "by owner". My home sold in 24 hours for the asking price. Best $400
+                                    you could spend to sell your home. " </p>
+
+                                <div class="text-center mt-5">
+                                    <ul class="text-xl font-medium text-amber-400 list-none mb-2">
+                                        <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                        <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                        <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                        <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                        <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                    </ul>
+
+                                    <img src="assets/images/client/02.jpg"
+                                        class="h-14 w-14 rounded-full shadow-md dark:shadow-gray-700 mx-auto" alt="">
+                                    <h6 class="mt-2 font-medium">Christa Smith</h6>
+                                    <span class="text-slate-400 text-sm">Manager</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="tiny-slide">
+                            <div class="text-center">
+                                <p class="text-lg text-slate-400 italic"> " My favorite part about selling my home
+                                    myself was that we got to meet and get to know the people personally. This made it
+                                    so much more enjoyable! " </p>
+
+                                <div class="text-center mt-5">
+                                    <ul class="text-xl font-medium text-amber-400 list-none mb-2">
+                                        <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                        <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                        <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                        <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                        <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                    </ul>
+
+                                    <img src="assets/images/client/03.jpg"
+                                        class="h-14 w-14 rounded-full shadow-md dark:shadow-gray-700 mx-auto" alt="">
+                                    <h6 class="mt-2 font-medium">Christa Smith</h6>
+                                    <span class="text-slate-400 text-sm">Manager</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="tiny-slide">
+                            <div class="text-center">
+                                <p class="text-lg text-slate-400 italic"> " Great experience all around! Easy to use and
+                                    efficient. " </p>
+
+                                <div class="text-center mt-5">
+                                    <ul class="text-xl font-medium text-amber-400 list-none mb-2">
+                                        <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                        <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                        <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                        <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                        <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                    </ul>
+
+                                    <img src="assets/images/client/04.jpg"
+                                        class="h-14 w-14 rounded-full shadow-md dark:shadow-gray-700 mx-auto" alt="">
+                                    <h6 class="mt-2 font-medium">Christa Smith</h6>
+                                    <span class="text-slate-400 text-sm">Manager</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="tiny-slide">
+                            <div class="text-center">
+                                <p class="text-lg text-slate-400 italic"> " Cartzio made selling my home easy and stress
+                                    free. They went above and beyond what is expected. " </p>
+
+                                <div class="text-center mt-5">
+                                    <ul class="text-xl font-medium text-amber-400 list-none mb-2">
+                                        <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                        <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                        <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                        <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                        <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                    </ul>
+
+                                    <img src="assets/images/client/05.jpg"
+                                        class="h-14 w-14 rounded-full shadow-md dark:shadow-gray-700 mx-auto" alt="">
+                                    <h6 class="mt-2 font-medium">Christa Smith</h6>
+                                    <span class="text-slate-400 text-sm">Manager</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="tiny-slide">
+                            <div class="text-center">
+                                <p class="text-lg text-slate-400 italic"> " Cartzio is fair priced, quick to respond,
+                                    and easy to use. I highly recommend their services! " </p>
+
+                                <div class="text-center mt-5">
+                                    <ul class="text-xl font-medium text-amber-400 list-none mb-2">
+                                        <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                        <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                        <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                        <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                        <li class="inline"><i class="ri-star-s-fill"></i></li>
+                                    </ul>
+
+                                    <img src="assets/images/client/06.jpg"
+                                        class="h-14 w-14 rounded-full shadow-md dark:shadow-gray-700 mx-auto" alt="">
+                                    <h6 class="mt-2 font-medium">Christa Smith</h6>
+                                    <span class="text-slate-400 text-sm">Manager</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div><!--end grid-->
+        </div><!--end container-->
+    </section><!--end section-->
+    <!-- End -->
+
+    <!-- Footer Start -->
+    <footer class="footer bg-slate-900 dark:bg-slate-800 relative text-gray-200 dark:text-gray-200">
+        <div class="container relative">
+            <div class="grid grid-cols-12">
+                <div class="col-span-12">
+                    <div class="py-15 px-0">
+                        <div class="grid md:grid-cols-12 grid-cols-1 gap-6">
+                            <div class="lg:col-span-3 md:col-span-12">
+                                <a href="#" class="text-[22px] focus:outline-none">
+                                    <img src="assets/images/logo-light.png" alt="">
+                                </a>
+                                <p class="mt-6 text-gray-300">Upgrade your style with our curated sets. Choose
+                                    confidence, embrace your unique look.</p>
+                                <ul class="list-none mt-6">
+
+                                    <li class="inline"><a href="https://dribbble.com/shreethemes" target="_blank"
+                                            class="size-8 inline-flex items-center justify-center tracking-wide align-middle text-base border border-gray-800 dark:border-slate-800 rounded-md hover:text-primary dark:hover:text-primary text-slate-300"><i
+                                                class="ri-dribbble-line" class="size-4 align-middle"
+                                                title="dribbble"></i></a></li>
+                                    <li class="inline"><a href="http://linkedin.com/company/shreethemes" target="_blank"
+                                            class="size-8 inline-flex items-center justify-center tracking-wide align-middle text-base border border-gray-800 dark:border-slate-800 rounded-md hover:text-primary dark:hover:text-primary text-slate-300"><i
+                                                class="ri-linkedin-line align-middle" title="Linkedin"></i></a></li>
+                                    <li class="inline"><a href="https://www.facebook.com/shreethemes" target="_blank"
+                                            class="size-8 inline-flex items-center justify-center tracking-wide align-middle text-base border border-gray-800 dark:border-slate-800 rounded-md hover:text-primary dark:hover:text-primary text-slate-300"><i
+                                                class="ri-facebook-line align-middle" title="facebook"></i></a></li>
+                                    <li class="inline"><a href="https://www.instagram.com/shreethemes/" target="_blank"
+                                            class="size-8 inline-flex items-center justify-center tracking-wide align-middle text-base border border-gray-800 dark:border-slate-800 rounded-md hover:text-primary dark:hover:text-primary text-slate-300"><i
+                                                class="ri-instagram-line align-middle" title="instagram"></i></a></li>
+                                    <li class="inline"><a href="https://twitter.com/shreethemes" target="_blank"
+                                            class="size-8 inline-flex items-center justify-center tracking-wide align-middle text-base border border-gray-800 dark:border-slate-800 rounded-md hover:text-primary dark:hover:text-primary text-slate-300"><i
+                                                class="ri-twitter-line align-middle" title="twitter"></i></a></li>
+                                    <li class="inline"><a href="mailto:support@shreethemes.in"
+                                            class="size-8 inline-flex items-center justify-center tracking-wide align-middle text-base border border-gray-800 dark:border-slate-800 rounded-md hover:text-primary dark:hover:text-primary text-slate-300"><i
+                                                class="ri-mail-line align-middle" title="email"></i></a></li>
+                                </ul><!--end icon-->
+                            </div><!--end col-->
+
+                            <div class="lg:col-span-6 md:col-span-12">
+                                <h5 class="tracking-[1px] text-gray-100 font-semibold">Shopping & Clothes</h5>
+
+                                <div class="grid md:grid-cols-12 grid-cols-1">
+                                    <div class="md:col-span-4">
+                                        <ul class="list-none footer-list mt-6">
+                                            <li><a href="#"
+                                                    class="text-gray-300 hover:text-gray-400 duration-500 ease-in-out"><i
+                                                        class="ri-arrow-right-s-line"></i> Men</a></li>
+                                            <li class="mt-2.5"><a href="#"
+                                                    class="text-gray-300 hover:text-gray-400 duration-500 ease-in-out"><i
+                                                        class="ri-arrow-right-s-line"></i> Jackets & Coats </a></li>
+                                            <li class="mt-2.5"><a href="#"
+                                                    class="text-gray-300 hover:text-gray-400 duration-500 ease-in-out"><i
+                                                        class="ri-arrow-right-s-line"></i> Jeans </a></li>
+                                            <li class="mt-2.5"><a href="#"
+                                                    class="text-gray-300 hover:text-gray-400 duration-500 ease-in-out"><i
+                                                        class="ri-arrow-right-s-line"></i> Loungewear </a></li>
+                                            <li class="mt-2.5"><a href="#"
+                                                    class="text-gray-300 hover:text-gray-400 duration-500 ease-in-out"><i
+                                                        class="ri-arrow-right-s-line"></i> Polo shirts </a></li>
+                                            <li class="mt-2.5"><a href="#"
+                                                    class="text-gray-300 hover:text-gray-400 duration-500 ease-in-out"><i
+                                                        class="ri-arrow-right-s-line"></i> Shirts</a></li>
+                                        </ul>
+                                    </div><!--end col-->
+
+                                    <div class="md:col-span-4">
+                                        <ul class="list-none footer-list mt-6">
+                                            <li><a href="#"
+                                                    class="text-gray-300 hover:text-gray-400 duration-500 ease-in-out"><i
+                                                        class="ri-arrow-right-s-line"></i> Shorts </a></li>
+                                            <li class="mt-2.5"><a href="#"
+                                                    class="text-gray-300 hover:text-gray-400 duration-500 ease-in-out"><i
+                                                        class="ri-arrow-right-s-line"></i> Suits Swimwear </a></li>
+                                            <li class="mt-2.5"><a href="#"
+                                                    class="text-gray-300 hover:text-gray-400 duration-500 ease-in-out"><i
+                                                        class="ri-arrow-right-s-line"></i> T-shirts </a></li>
+                                            <li class="mt-2.5"><a href="#"
+                                                    class="text-gray-300 hover:text-gray-400 duration-500 ease-in-out"><i
+                                                        class="ri-arrow-right-s-line"></i> Tracksuits </a></li>
+                                            <li class="mt-2.5"><a href="#"
+                                                    class="text-gray-300 hover:text-gray-400 duration-500 ease-in-out"><i
+                                                        class="ri-arrow-right-s-line"></i> Trousers</a></li>
+                                            <li class="mt-2.5"><a href="#"
+                                                    class="text-gray-300 hover:text-gray-400 duration-500 ease-in-out"><i
+                                                        class="ri-arrow-right-s-line"></i> Shirts</a></li>
+                                        </ul>
+                                    </div><!--end col-->
+
+                                    <div class="md:col-span-4">
+                                        <ul class="list-none footer-list mt-6">
+                                            <li><a href="#"
+                                                    class="text-gray-300 hover:text-gray-400 duration-500 ease-in-out"><i
+                                                        class="ri-arrow-right-s-line"></i> My account </a></li>
+                                            <li class="mt-2.5"><a href="#"
+                                                    class="text-gray-300 hover:text-gray-400 duration-500 ease-in-out"><i
+                                                        class="ri-arrow-right-s-line"></i> Order History </a></li>
+                                            <li class="mt-2.5"><a href="#"
+                                                    class="text-gray-300 hover:text-gray-400 duration-500 ease-in-out"><i
+                                                        class="ri-arrow-right-s-line"></i> Wish List </a></li>
+                                            <li class="mt-2.5"><a href="#"
+                                                    class="text-gray-300 hover:text-gray-400 duration-500 ease-in-out"><i
+                                                        class="ri-arrow-right-s-line"></i> Newsletter</a></li>
+                                            <li class="mt-2.5"><a href="#"
+                                                    class="text-gray-300 hover:text-gray-400 duration-500 ease-in-out"><i
+                                                        class="ri-arrow-right-s-line"></i> Affiliate</a></li>
+                                            <li class="mt-2.5"><a href="#"
+                                                    class="text-gray-300 hover:text-gray-400 duration-500 ease-in-out"><i
+                                                        class="ri-arrow-right-s-line"></i> Returns</a></li>
+                                        </ul>
+                                    </div><!--end col-->
+                                </div>
+                            </div>
+
+                            <div class="lg:col-span-3 md:col-span-4">
+                                <h5 class="tracking-[1px] text-gray-100 font-semibold">Newsletter</h5>
+                                <p class="mt-6">Sign up and receive the latest tips via email.</p>
+                                <form>
+                                    <div class="grid grid-cols-1">
+                                        <div class="my-3">
+                                            <label class="form-label">Write your email <span
+                                                    class="text-red-600">*</span></label>
+                                            <div class="form-icon relative mt-2">
+                                                <i class="ri-mail-line absolute top-1.5 inset-s-4"></i>
+                                                <input type="email"
+                                                    class="ps-12 rounded-sm w-full py-2 px-3 h-10 bg-gray-800 border-0 text-gray-100 focus:shadow-none focus:ring-0 placeholder:text-gray-200 outline-none"
+                                                    placeholder="Email" name="email" required="">
+                                            </div>
+                                        </div>
+
+                                        <button type="submit" id="submitsubscribe" name="send"
+                                            class="py-2 px-5 inline-block font-semibold tracking-wide align-middle duration-500 text-base text-center bg-primary text-white rounded-md">Subscribe</button>
+                                    </div>
+                                </form>
+                            </div><!--end col-->
+                        </div><!--end grid-->
+                    </div><!--end col-->
+                </div>
+            </div><!--end grid-->
+
+            <div class="grid grid-cols-1">
+                <div class="py-7.5 px-0 border-t border-slate-800 dark:border-slate-700">
+                    <div class="grid lg:grid-cols-4 md:grid-cols-2">
+                        <div class="flex items-center lg:justify-center">
+                            <i class="ri-truck-line text-lg mb-0 me-2"></i>
+                            <h6 class="mb-0 font-medium">Free delivery</h6>
+                        </div><!--end content-->
+
+                        <div class="flex items-center lg:justify-center">
+                            <i class="ri-archive-line align-middle text-lg mb-0 me-2"></i>
+                            <h6 class="mb-0 font-medium">Non-contact shipping</h6>
+                        </div><!--end content-->
+
+                        <div class="flex items-center lg:justify-center">
+                            <i class="ri-cash-line text-lg mb-0 me-2"></i>
+                            <h6 class="mb-0 font-medium">Money-back quarantee</h6>
+                        </div><!--end content-->
+
+                        <div class="flex items-center lg:justify-center">
+                            <i class="ri-shield-check-line align-middle text-lg mb-0 me-2"></i>
+                            <h6 class="mb-0 font-medium">Secure payments</h6>
+                        </div><!--end content-->
+                    </div><!--end grid-->
+                </div><!--end-->
+            </div><!--end grid-->
+        </div><!--end container-->
+
+        <div class="py-7.5 px-0 border-t border-slate-800 dark:border-slate-700">
+            <div class="container relative text-center">
+                <div class="grid md:grid-cols-2 items-center">
+                    <div class="md:text-start text-center">
+                        <p class="mb-0">©
+                            <script>document.write(new Date().getFullYear())</script> Cartzio. Design with <i
+                                class="ri-heart-fill text-red-600"></i> by <a href="https://shreethemes.in/"
+                                target="_blank" class="text-reset">Shreethemes</a>.
+                        </p>
+                    </div>
+
+                    <ul class="list-none md:text-end text-center mt-6 md:mt-0">
+                        <li class="inline"><a href="#"><img src="assets/images/payments/american-express.jpg"
+                                    class="max-h-6 rounded-sm inline" title="American Express" alt=""></a></li>
+                        <li class="inline"><a href="#"><img src="assets/images/payments/discover.jpg"
+                                    class="max-h-6 rounded-sm inline" title="Discover" alt=""></a></li>
+                        <li class="inline"><a href="#"><img src="assets/images/payments/mastercard.jpg"
+                                    class="max-h-6 rounded-sm inline" title="Master Card" alt=""></a></li>
+                        <li class="inline"><a href="#"><img src="assets/images/payments/paypal.jpg"
+                                    class="max-h-6 rounded-sm inline" title="Paypal" alt=""></a></li>
+                        <li class="inline"><a href="#"><img src="assets/images/payments/visa.jpg"
+                                    class="max-h-6 rounded-sm inline" title="Visa" alt=""></a></li>
+                    </ul>
+                </div><!--end grid-->
+            </div><!--end container-->
+        </div>
+    </footer><!--end footer-->
+    <!-- Footer End -->
+    <!-- Switcher -->
+    <div class="fixed top-1/4 -left-2 z-50">
+        <span class="relative inline-block rotate-90">
+            <input type="checkbox" class="checkbox opacity-0 absolute" id="chk">
+            <label
+                class="label bg-slate-900 dark:bg-white shadow-sm dark:shadow-gray-800 cursor-pointer rounded-full flex justify-between items-center p-1 w-14 h-8"
+                for="chk">
+                <i class="ri-moon-line text-lg text-yellow-500"></i>
+                <i class="ri-sun-line text-lg text-yellow-500"></i>
+                <span class="ball bg-white dark:bg-slate-900 rounded-full absolute top-0.5 left-0.5 size-7"></span>
+            </label>
+        </span>
+    </div>
+
+    <!-- LTR & RTL Mode Code -->
+    <div class="fixed top-[40%] -left-3 z-50">
+        <a href="#" id="switchRtl">
+            <span
+                class="py-1 px-3 relative inline-block rounded-b-md -rotate-90 bg-white dark:bg-slate-900 shadow-md dark:shadow-sm dark:shadow-gray-800 font-semibold rtl:block ltr:hidden">LTR</span>
+            <span
+                class="py-1 px-3 relative inline-block rounded-b-md -rotate-90 bg-white dark:bg-slate-900 shadow-md dark:shadow-sm dark:shadow-gray-800 font-semibold ltr:block rtl:hidden">RTL</span>
+        </a>
+    </div>
+    <!-- LTR & RTL Mode Code -->
+
+    <!-- Back to top -->
+    <a href="#" onclick="topFunction()" id="back-to-top"
+        class="back-to-top fixed hidden text-lg rounded-full z-10 bottom-5 inset-e-5 size-9 text-center bg-primary text-white justify-center items-center"><i
+            class="ri-arrow-up-s-line"></i></a>
+    <!-- Back to top -->
+
+    <!-- JAVASCRIPTS -->
+    <script src="assets/libs/tiny-slider/min/tiny-slider.js"></script>
+    <script src="assets/js/plugins.init.js"></script>
+    <script src="assets/js/app.js"></script>
+    <!-- JAVASCRIPTS -->
+</body>
+
+
+<!-- Mirrored from https://cartzio.vercel.app/layouts/index-grocery.html by HTTrack Website Copier/3.x [XR&CO], Sun, 20 Dec 2026 22:34:16 GMT -->
+</html>

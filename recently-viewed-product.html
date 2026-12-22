@@ -1,0 +1,725 @@
+<!DOCTYPE html>
+<html lang="fa" class="light scroll-smooth" dir="rtl">
+
+
+<!-- Mirrored from https://cartzio.vercel.app/layouts/recently-viewed-product.html by HTTrack Website Copier/3.x [XR&CO], Sun, 20 Dec 2026 22:34:31 GMT -->
+<!-- Added by HTTrack --><meta http-equiv="content-type" content="text/html;charset=utf-8" /><!-- /Added by HTTrack -->
+<head>
+    <meta charset="UTF-8">
+    <title>Cartzio - Fashion Store eCommerce Tailwind CSS Landing Template</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta content="Fashion Store eCommerce Tailwind CSS Landing Template" name="description">
+    <meta content="Shop, Fashion, eCommerce, Cart, Shop Cart, tailwind css, Admin, Landing" name="keywords">
+    <meta name="author" content="Shreethemes">
+    <meta name="website" content="https://shreethemes.in/">
+    <meta name="email" content="support@shreethemes.in">
+    <meta name="version" content="1.5.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+    <!-- favicon -->
+    <link rel="shortcut icon" href="assets/images/favicon.ico">
+
+    <!-- Css -->
+    <!-- Main Css -->
+    <link href="assets/libs/remixicon/fonts/remixicon.css" rel="stylesheet" type="text/css" />
+    <link href="assets/css/tailwind.css" rel="stylesheet" type="text/css">
+
+</head>
+
+<body class="dark:bg-slate-900">
+    <!-- Loader Start -->
+    <!-- <div id="preloader">
+            <div id="status">
+                <div class="spinner">
+                    <div class="double-bounce1"></div>
+                    <div class="double-bounce2"></div>
+                </div>
+            </div>
+        </div> -->
+    <!-- Loader End -->
+
+    <!-- Start Navbar -->
+    <nav id="topnav" class="defaultscroll is-sticky">
+        <div class="container relative">
+            <!-- Logo container-->
+            <a class="logo" href="index.html">
+                <div>
+                    <img src="assets/images/logo-dark.png" class="h-5.5 inline-block dark:hidden" alt="">
+                    <img src="assets/images/logo-white.png" class="h-5.5 hidden dark:inline-block" alt="">
+                </div>
+            </a>
+            <!-- End Logo container-->
+
+            <!-- Start Mobile Toggle -->
+            <div class="menu-extras">
+                <div class="menu-item">
+                    <a class="navbar-toggle" id="isToggle" onclick="toggleMenu()">
+                        <div class="lines">
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                        </div>
+                    </a>
+                </div>
+            </div>
+            <!-- End Mobile Toggle -->
+
+            <!--Login button inset-s-->
+            <ul class="buy-button list-none mb-0">
+                <li class="dropdown inline-block relative pe-1">
+                    <button data-dropdown-toggle="dropdown" class="dropdown-toggle align-middle inline-flex"
+                        type="button">
+                        <i class="ri-search-line"></i>
+                    </button>
+                    <!-- Dropdown menu -->
+                    <div class="dropdown-menu absolute overflow-hidden inset-e-0 m-0 mt-5 z-10 md:w-52 w-48 rounded-md bg-white dark:bg-slate-900 shadow-sm dark:shadow-gray-800 hidden"
+                        onclick="event.stopPropagation();">
+                        <div class="relative">
+                            <i class="ri-search-line absolute top-2.25 inset-e-3"></i>
+                            <input type="text"
+                                class="h-9 px-3 pe-10 w-full border-0 focus:ring-0 outline-none bg-white dark:bg-slate-900 shadow-sm dark:shadow-gray-800"
+                                name="s" id="searchItem" placeholder="Search...">
+                        </div>
+                    </div>
+                </li>
+
+                <li class="dropdown inline-block relative ps-0.5">
+                    <button data-dropdown-toggle="dropdown"
+                        class="dropdown-toggle size-9 inline-flex items-center justify-center tracking-wide align-middle duration-500 text-base text-center rounded-full bg-primary border border-primary text-white"
+                        type="button">
+                        <i class="ri-shopping-cart-line"></i>
+                    </button>
+                    <!-- Dropdown menu -->
+                    <div class="dropdown-menu absolute inset-e-0 m-0 mt-4 z-10 w-64 rounded-md bg-white dark:bg-slate-900 shadow-sm dark:shadow-gray-800 hidden"
+                        onclick="event.stopPropagation();">
+                        <ul class="py-3 text-start" aria-labelledby="dropdownDefault">
+                            <li>
+                                <a href="#" class="flex items-center justify-between py-1.5 px-4">
+                                    <span class="flex items-center">
+                                        <img src="assets/images/shop/trendy-shirt.jpg"
+                                            class="rounded-sm shadow-sm dark:shadow-gray-800 w-9" alt="">
+                                        <span class="ms-3">
+                                            <span class="block font-semibold">T-shirt (M)</span>
+                                            <span class="block text-sm text-slate-400">$320 X 2</span>
+                                        </span>
+                                    </span>
+
+                                    <span class="font-semibold">$640</span>
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="#" class="flex items-center justify-between py-1.5 px-4">
+                                    <span class="flex items-center">
+                                        <img src="assets/images/shop/luxurious-bag2.jpg"
+                                            class="rounded-sm shadow-sm dark:shadow-gray-800 w-9" alt="">
+                                        <span class="ms-3">
+                                            <span class="block font-semibold">Bag</span>
+                                            <span class="block text-sm text-slate-400">$50 X 5</span>
+                                        </span>
+                                    </span>
+
+                                    <span class="font-semibold">$250</span>
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="#" class="flex items-center justify-between py-1.5 px-4">
+                                    <span class="flex items-center">
+                                        <img src="assets/images/shop/apple-smart-watch.jpg"
+                                            class="rounded-sm shadow-sm dark:shadow-gray-800 w-9" alt="">
+                                        <span class="ms-3">
+                                            <span class="block font-semibold">Watch (Men)</span>
+                                            <span class="block text-sm text-slate-400">$800 X 1</span>
+                                        </span>
+                                    </span>
+
+                                    <span class="font-semibold">$800</span>
+                                </a>
+                            </li>
+
+                            <li class="border-t border-gray-100 dark:border-gray-800 my-2"></li>
+
+                            <li class="flex items-center justify-between py-1.5 px-4">
+                                <h6 class="font-semibold mb-0">Total($):</h6>
+                                <h6 class="font-semibold mb-0">$1690</h6>
+                            </li>
+
+                            <li class="py-1.5 px-4">
+                                <span class="text-center block">
+                                    <a href="javascript:void(0)"
+                                        class="py-1.25 px-4 inline-block font-semibold tracking-wide align-middle duration-500 text-sm text-center rounded-md bg-primary border border-primary text-white">View
+                                        Cart</a>
+                                    <a href="javascript:void(0)"
+                                        class="py-1.25 px-4 inline-block font-semibold tracking-wide align-middle duration-500 text-sm text-center rounded-md bg-primary border border-primary text-white">Checkout</a>
+                                </span>
+                                <p class="text-sm text-slate-400 mt-1">*T&C Apply</p>
+                            </li>
+                        </ul>
+                    </div>
+                </li>
+
+                <li class="inline-block ps-0.5">
+                    <a href="javascript:void(0)"
+                        class="size-9 inline-flex items-center justify-center tracking-wide align-middle duration-500 text-base text-center rounded-full bg-primary text-white">
+                        <i class="ri-heart-line"></i>
+                    </a>
+                </li>
+
+                <li class="dropdown inline-block relative ps-0.5">
+                    <button data-dropdown-toggle="dropdown" class="dropdown-toggle items-center" type="button">
+                        <span
+                            class="size-9 inline-flex items-center justify-center tracking-wide align-middle duration-500 text-base text-center rounded-full border border-primary bg-primary text-white"><img
+                                src="assets/images/client/16.jpg" class="rounded-full" alt=""></span>
+                    </button>
+                    <!-- Dropdown menu -->
+                    <div class="dropdown-menu absolute inset-e-0 m-0 mt-4 z-10 w-48 rounded-md overflow-hidden bg-white dark:bg-slate-900 shadow-sm dark:shadow-gray-700 hidden"
+                        onclick="event.stopPropagation();">
+                        <ul class="py-2 text-start">
+                            <li>
+                                <p class="text-slate-400 pt-2 px-4">Welcome Jesus!</p>
+                            </li>
+                            <li>
+                                <p class="flex items-center font-medium py-2 px-4"><i
+                                        class="ri-money-dollar-circle-line me-2"></i> Balance: <span
+                                        class="text-primary ms-2">$ 245.10</span></p>
+                            </li>
+                            <li>
+                                <a href="user-account.html"
+                                    class="flex items-center font-medium py-2 px-4 dark:text-white/70 hover:text-primary dark:hover:text-white"><i
+                                        class="ri-user-line me-2"></i>Account</a>
+                            </li>
+                            <li>
+                                <a href="helpcenter.html"
+                                    class="flex items-center font-medium py-2 px-4 dark:text-white/70 hover:text-primary dark:hover:text-white"><i
+                                        class="ri-question-line me-2"></i>Helpcenter</a>
+                            </li>
+                            <li>
+                                <a href="user-setting.html"
+                                    class="flex items-center font-medium py-2 px-4 dark:text-white/70 hover:text-primary dark:hover:text-white"><i
+                                        class="ri-settings-line me-2"></i>Settings</a>
+                            </li>
+                            <li class="border-t border-gray-100 dark:border-gray-800 my-2"></li>
+                            <li>
+                                <a href="login.html"
+                                    class="flex items-center font-medium py-2 px-4 dark:text-white/70 hover:text-primary dark:hover:text-white"><i
+                                        class="ri-logout-circle-r-line me-2"></i>Logout</a>
+                            </li>
+                        </ul>
+                    </div>
+                </li><!--end dropdown-->
+            </ul>
+            <!--Login button inset-e-->
+
+            <div id="navigation">
+                <!-- Navigation Menu-->
+                <ul class="navigation-menu">
+                    <li class="has-submenu parent-menu-item">
+                        <a href="javascript:void(0)">Hero</a><span class="menu-arrow"></span>
+                        <ul class="submenu">
+                            <li><a href="index.html" class="sub-menu-item">Fashion One</a></li>
+                            <li><a href="index-fashion-two.html" class="sub-menu-item">Fashion Two</a></li>
+                            <li><a href="index-fashion-three.html" class="sub-menu-item">Fashion Three</a></li>
+                            <li><a href="index-fashion-four.html" class="sub-menu-item">Fashion Four</a></li>
+                            <li><a href="index-grocery.html" class="sub-menu-item">Grocery <span
+                                        class="bg-red-600 inline-block text-white text-[10px] font-bold px-2.5 py-0.5 rounded-sm h-5 ms-1">New</span></a>
+                            </li>
+                            <li><a href="index-modern.html" class="sub-menu-item">Modern Shop <span
+                                        class="bg-red-600 inline-block text-white text-[10px] font-bold px-2.5 py-0.5 rounded-sm h-5 ms-1">New</span></a>
+                            </li>
+                        </ul>
+                    </li>
+
+                    <li class="has-submenu parent-parent-menu-item">
+                        <a href="javascript:void(0)">Products</a><span class="menu-arrow"></span>
+
+                        <ul class="submenu megamenu">
+                            <li>
+                                <ul>
+                                    <li class="megamenu-head">Product Features</li>
+                                    <li><a href="#!" class="sub-menu-item">Bundle - Upsell</a></li>
+                                    <li><a href="#!" class="sub-menu-item">Hot Stock</a></li>
+                                    <li><a href="#!" class="sub-menu-item">Sticky Add To Cart</a></li>
+                                    <li><a href="#!" class="sub-menu-item">Notify Me (Out Of Stock)</a></li>
+                                    <li><a href="#!" class="sub-menu-item">Ask An Expert</a></li>
+                                    <li><a href="#!" class="sub-menu-item">Variant Image Grouped</a></li>
+                                    <li><a href="#!" class="sub-menu-item">Wishlist</a></li>
+                                    <li><a href="#!" class="sub-menu-item">Trust Badge</a></li>
+                                    <li><a href="#!" class="sub-menu-item">Delivery Information</a></li>
+                                </ul>
+                            </li>
+
+                            <li>
+                                <ul>
+                                    <li class="megamenu-head">Product Features</li>
+                                    <li><a href="#!" class="sub-menu-item">Sold In Last</a></li>
+                                    <li><a href="#!" class="sub-menu-item">Color Comparison</a></li>
+                                    <li><a href="#!" class="sub-menu-item">Product Swatches</a></li>
+                                    <li><a href="#!" class="sub-menu-item">Product Select Options</a></li>
+                                    <li><a href="#!" class="sub-menu-item">Pre-Order</a></li>
+                                    <li><a href="#!" class="sub-menu-item">Product 3D, AR Models</a></li>
+                                    <li><a href="#!" class="sub-menu-item">Terms And Conditions Checkbox</a></li>
+                                    <li><a href="#!" class="sub-menu-item">Variant Metafield Description</a></li>
+                                    <li><a href="#!" class="sub-menu-item">Variant Metafield Property</a></li>
+                                </ul>
+                            </li>
+
+                            <li>
+                                <ul>
+                                    <li class="megamenu-head">Product Features</li>
+                                    <li><a href="#!" class="sub-menu-item">Product Video</a></li>
+                                    <li><a href="#!" class="sub-menu-item">Size Chart</a></li>
+                                    <li><a href="#!" class="sub-menu-item">Dynamic Checkout</a></li>
+                                    <li><a href="#!" class="sub-menu-item">Product Countdown</a></li>
+                                    <li><a href="#!" class="sub-menu-item">Custom Content</a></li>
+                                    <li><a href="#!" class="sub-menu-item">Custom Options</a></li>
+                                    <li><a href="#!" class="sub-menu-item">Product Combo</a></li>
+                                    <li><a href="#!" class="sub-menu-item">Product Complementary</a></li>
+                                    <li><a href="#!" class="sub-menu-item">Auto Discount</a></li>
+                                </ul>
+                            </li>
+
+                            <li>
+                                <ul>
+                                    <li class="megamenu-head">Product Features</li>
+                                    <li><a href="#!" class="sub-menu-item">Custom Product Tabs</a></li>
+                                    <li><a href="#!" class="sub-menu-item">Vertical Product Tab</a></li>
+                                    <li><a href="#!" class="sub-menu-item">Horizontal Product Tab</a></li>
+                                    <li><a href="#!" class="sub-menu-item">Social Share</a></li>
+                                    <li><a href="#!" class="sub-menu-item">Related Products</a></li>
+                                    <li><a href="#!" class="sub-menu-item">Recently Viewed Products</a></li>
+                                    <li><a href="#!" class="sub-menu-item">Custom Label</a></li>
+                                    <li><a href="#!" class="sub-menu-item">Local Pick Up</a></li>
+                                </ul>
+                            </li>
+
+                            <li>
+                                <ul>
+                                    <li class="megamenu-head"><img src="assets/images/cta.png" alt=""></li>
+
+                                    <li class="text-center"><a href="#!"
+                                            class="py-2 px-5 inline-block font-medium tracking-wide align-middle duration-500 text-base text-center bg-primary/10 text-primary rounded-md me-2 mt-2"><i
+                                                class="ri-shopping-cart-line"></i> Shop Now</a></li>
+                                </ul>
+                            </li>
+                        </ul>
+                    </li>
+
+                    <li class="has-submenu parent-parent-menu-item"><a href="javascript:void(0)"> Shop </a><span
+                            class="menu-arrow"></span>
+                        <ul class="submenu">
+                            <li class="has-submenu parent-menu-item">
+                                <a href="javascript:void(0)"> Shop Grid </a><span class="submenu-arrow"></span>
+                                <ul class="submenu">
+                                    <li><a href="shop-grid.html" class="sub-menu-item">Shop Grid</a></li>
+                                    <li><a href="shop-grid-left-sidebar.html" class="sub-menu-item">Grid Left
+                                            Sidebar</a></li>
+                                    <li><a href="shop-grid-right-sidebar.html" class="sub-menu-item">Grid Right
+                                            Sidebar</a></li>
+                                </ul>
+                            </li>
+
+                            <li class="has-submenu parent-menu-item">
+                                <a href="javascript:void(0)"> Shop List </a><span class="submenu-arrow"></span>
+                                <ul class="submenu">
+                                    <li><a href="shop-list.html" class="sub-menu-item">Shop List</a></li>
+                                    <li><a href="shop-list-left-sidebar.html" class="sub-menu-item">List Left
+                                            Sidebar</a></li>
+                                    <li><a href="shop-list-right-sidebar.html" class="sub-menu-item">List Right
+                                            Sidebar</a></li>
+                                </ul>
+                            </li>
+
+                            <li class="has-submenu parent-menu-item">
+                                <a href="javascript:void(0)"> Shop Detail </a><span class="submenu-arrow"></span>
+                                <ul class="submenu">
+                                    <li><a href="product-detail-one.html" class="sub-menu-item">Product Detail One</a>
+                                    </li>
+                                    <li><a href="product-detail-two.html" class="sub-menu-item">Product Detail Two</a>
+                                    </li>
+                                    <li><a href="product-detail-three.html" class="sub-menu-item">Product Detail
+                                            Three</a></li>
+                                </ul>
+                            </li>
+                            <li><a href="shop-cart.html" class="sub-menu-item">Shop Cart</a></li>
+                            <li><a href="shop-checkout.html" class="sub-menu-item">Checkout</a></li>
+                            <li><a href="our-store.html" class="sub-menu-item">Our Store</a></li>
+                            <li><a href="brands.html" class="sub-menu-item">Brands</a></li>
+                            <li><a href="compare-product.html" class="sub-menu-item">Compare Product</a></li>
+                            <li><a href="recently-viewed-product.html" class="sub-menu-item">Recently Viewed
+                                    Products</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="has-submenu parent-parent-menu-item">
+                        <a href="javascript:void(0)">Pages</a><span class="menu-arrow"></span>
+                        <ul class="submenu">
+                            <li><a href="aboutus.html" class="sub-menu-item">About Us</a></li>
+
+                            <li class="has-submenu parent-menu-item"><a href="javascript:void(0)"> My Account</a><span
+                                    class="submenu-arrow"></span>
+                                <ul class="submenu">
+                                    <li><a href="user-account.html" class="sub-menu-item">User Account</a></li>
+                                    <li><a href="user-billing.html" class="sub-menu-item">Billing</a></li>
+                                    <li><a href="user-payment.html" class="sub-menu-item">Payment</a></li>
+                                    <li><a href="user-invoice.html" class="sub-menu-item">Invoice</a></li>
+                                    <li><a href="user-social.html" class="sub-menu-item">Social</a></li>
+                                    <li><a href="user-notification.html" class="sub-menu-item">Notification</a></li>
+                                    <li><a href="user-setting.html" class="sub-menu-item">Setting</a></li>
+                                </ul>
+                            </li>
+
+                            <li class="has-submenu parent-menu-item"><a href="javascript:void(0)"> Email Template
+                                </a><span class="submenu-arrow"></span>
+                                <ul class="submenu">
+                                    <li><a href="email-confirmation.html" class="sub-menu-item"> Confirmation</a></li>
+                                    <li><a href="email-cart.html" class="sub-menu-item"> Cart</a></li>
+                                    <li><a href="email-offers.html" class="sub-menu-item"> Offers</a></li>
+                                    <li><a href="email-order-success.html" class="sub-menu-item"> Order Success</a></li>
+                                    <li><a href="email-gift-voucher.html" class="sub-menu-item"> Gift Voucher</a></li>
+                                    <li><a href="email-reset-password.html" class="sub-menu-item"> Reset Password</a>
+                                    </li>
+                                    <li><a href="email-item-review.html" class="sub-menu-item"> Item Review</a></li>
+                                </ul>
+                            </li>
+
+                            <li class="has-submenu parent-menu-item"><a href="javascript:void(0)"> Blog </a><span
+                                    class="submenu-arrow"></span>
+                                <ul class="submenu">
+                                    <li><a href="blogs.html" class="sub-menu-item"> Blogs</a></li>
+                                    <li><a href="blog-detail.html" class="sub-menu-item"> Blog Detail</a></li>
+                                </ul>
+                            </li>
+
+                            <li><a href="career.html" class="sub-menu-item">Career </a></li>
+
+                            <li class="has-submenu parent-menu-item">
+                                <a href="javascript:void(0)"> Helpcenter </a><span class="submenu-arrow"></span>
+                                <ul class="submenu">
+                                    <li><a href="helpcenter.html" class="sub-menu-item">Overview</a></li>
+                                    <li><a href="helpcenter-faqs.html" class="sub-menu-item">FAQs</a></li>
+                                    <li><a href="helpcenter-guides.html" class="sub-menu-item">Guides</a></li>
+                                    <li><a href="helpcenter-support.html" class="sub-menu-item">Support</a></li>
+                                </ul>
+                            </li>
+
+                            <li class="has-submenu parent-menu-item"><a href="javascript:void(0)"> Auth Pages </a><span
+                                    class="submenu-arrow"></span>
+                                <ul class="submenu">
+                                    <li><a href="login.html" class="sub-menu-item"> Login</a></li>
+                                    <li><a href="signup.html" class="sub-menu-item"> Signup</a></li>
+                                    <li><a href="forgot-password.html" class="sub-menu-item"> Forgot Password</a></li>
+                                    <li><a href="lock-screen.html" class="sub-menu-item"> Lock Screen</a></li>
+                                </ul>
+                            </li>
+
+                            <li class="has-submenu parent-menu-item"><a href="javascript:void(0)"> Utility </a><span
+                                    class="submenu-arrow"></span>
+                                <ul class="submenu">
+                                    <li><a href="terms.html" class="sub-menu-item">Terms of Services</a></li>
+                                    <li><a href="privacy.html" class="sub-menu-item">Privacy Policy</a></li>
+                                </ul>
+                            </li>
+
+                            <li class="has-submenu parent-menu-item"><a href="javascript:void(0)"> Special </a><span
+                                    class="submenu-arrow"></span>
+                                <ul class="submenu">
+                                    <li><a href="comingsoon.html" class="sub-menu-item"> Coming Soon</a></li>
+                                    <li><a href="maintenance.html" class="sub-menu-item"> Maintenance</a></li>
+                                    <li><a href="error.html" class="sub-menu-item"> 404!</a></li>
+                                </ul>
+                            </li>
+
+                            <li class="has-submenu parent-menu-item"><a href="javascript:void(0)"> Multi Level
+                                    Menu</a><span class="submenu-arrow"></span>
+                                <ul class="submenu">
+                                    <li><a href="javascript:void(0)" class="sub-menu-item">Level 1.0</a></li>
+                                    <li class="has-submenu child-menu-item"><a href="javascript:void(0)"> Level 2.0
+                                        </a><span class="submenu-arrow"></span>
+                                        <ul class="submenu">
+                                            <li><a href="javascript:void(0)" class="sub-menu-item">Level 2.1</a></li>
+                                            <li><a href="javascript:void(0)" class="sub-menu-item">Level 2.2</a></li>
+                                        </ul>
+                                    </li>
+                                </ul>
+                            </li>
+                        </ul>
+                    </li>
+
+                    <li><a href="sale.html" class="sub-menu-item">Sale</a></li>
+
+                    <li><a href="contact.html" class="sub-menu-item">Contact</a></li>
+                </ul><!--end navigation menu-->
+            </div><!--end navigation-->
+        </div><!--end container-->
+    </nav><!--end header-->
+    <!-- End Navbar -->
+
+    <!-- Start Hero -->
+    <section class="relative table w-full py-20 lg:py-24 bg-gray-50 dark:bg-slate-800">
+        <div class="container relative">
+            <div class="grid grid-cols-1 text-center mt-14">
+                <h3 class="text-3xl leading-normal font-semibold">Recently Viewed Products</h3>
+            </div><!--end grid-->
+        </div><!--end container-->
+
+        <div class="absolute text-center z-10 bottom-5 inset-s-0 inset-e-0 mx-3">
+            <ul class="tracking-[0.5px] mb-0 inline-block">
+                <li class="inline-block uppercase text-[13px] font-bold duration-500 ease-in-out hover:text-primary"><a
+                        href="index.html">Cartzio</a></li>
+                <li class="inline-block text-base text-slate-950 dark:text-white mx-0.5 ltr:rotate-0 rtl:rotate-180"><i
+                        class="ri-arrow-right-s-line"></i></li>
+                <li class="inline-block uppercase text-[13px] font-bold text-primary" aria-current="page">Recently
+                    Viewed Products</li>
+            </ul>
+        </div>
+    </section><!--end section-->
+    <!-- End Hero -->
+
+    <!-- Start -->
+    <section class="relative md:py-24 py-16">
+        <div class="container relative">
+            <div class="grid grid-cols-1">
+                <div class="rounded-sm p-6 shadow-sm dark:shadow-gray-800">
+                    <p class="text-slate-400">No products were in recently viewed page. <a href="#"
+                            class="font-medium text-primary">Back to shopping</a></p>
+                </div>
+            </div>
+        </div><!--end container-->
+    </section><!--end section-->
+    <!-- End -->
+
+    <!-- Footer Start -->
+    <footer class="footer bg-slate-900 dark:bg-slate-800 relative text-gray-200 dark:text-gray-200">
+        <div class="container relative">
+            <div class="grid grid-cols-12">
+                <div class="col-span-12">
+                    <div class="py-15 px-0">
+                        <div class="grid md:grid-cols-12 grid-cols-1 gap-6">
+                            <div class="lg:col-span-3 md:col-span-12">
+                                <a href="#" class="text-[22px] focus:outline-none">
+                                    <img src="assets/images/logo-light.png" alt="">
+                                </a>
+                                <p class="mt-6 text-gray-300">Upgrade your style with our curated sets. Choose
+                                    confidence, embrace your unique look.</p>
+                                <ul class="list-none mt-6">
+
+                                    <li class="inline"><a href="https://dribbble.com/shreethemes" target="_blank"
+                                            class="size-8 inline-flex items-center justify-center tracking-wide align-middle text-base border border-gray-800 dark:border-slate-800 rounded-md hover:text-primary dark:hover:text-primary text-slate-300"><i
+                                                class="ri-dribbble-line" class="size-4 align-middle"
+                                                title="dribbble"></i></a></li>
+                                    <li class="inline"><a href="http://linkedin.com/company/shreethemes" target="_blank"
+                                            class="size-8 inline-flex items-center justify-center tracking-wide align-middle text-base border border-gray-800 dark:border-slate-800 rounded-md hover:text-primary dark:hover:text-primary text-slate-300"><i
+                                                class="ri-linkedin-line align-middle" title="Linkedin"></i></a></li>
+                                    <li class="inline"><a href="https://www.facebook.com/shreethemes" target="_blank"
+                                            class="size-8 inline-flex items-center justify-center tracking-wide align-middle text-base border border-gray-800 dark:border-slate-800 rounded-md hover:text-primary dark:hover:text-primary text-slate-300"><i
+                                                class="ri-facebook-line align-middle" title="facebook"></i></a></li>
+                                    <li class="inline"><a href="https://www.instagram.com/shreethemes/" target="_blank"
+                                            class="size-8 inline-flex items-center justify-center tracking-wide align-middle text-base border border-gray-800 dark:border-slate-800 rounded-md hover:text-primary dark:hover:text-primary text-slate-300"><i
+                                                class="ri-instagram-line align-middle" title="instagram"></i></a></li>
+                                    <li class="inline"><a href="https://twitter.com/shreethemes" target="_blank"
+                                            class="size-8 inline-flex items-center justify-center tracking-wide align-middle text-base border border-gray-800 dark:border-slate-800 rounded-md hover:text-primary dark:hover:text-primary text-slate-300"><i
+                                                class="ri-twitter-line align-middle" title="twitter"></i></a></li>
+                                    <li class="inline"><a href="mailto:support@shreethemes.in"
+                                            class="size-8 inline-flex items-center justify-center tracking-wide align-middle text-base border border-gray-800 dark:border-slate-800 rounded-md hover:text-primary dark:hover:text-primary text-slate-300"><i
+                                                class="ri-mail-line align-middle" title="email"></i></a></li>
+                                </ul><!--end icon-->
+                            </div><!--end col-->
+
+                            <div class="lg:col-span-6 md:col-span-12">
+                                <h5 class="tracking-[1px] text-gray-100 font-semibold">Shopping & Clothes</h5>
+
+                                <div class="grid md:grid-cols-12 grid-cols-1">
+                                    <div class="md:col-span-4">
+                                        <ul class="list-none footer-list mt-6">
+                                            <li><a href="#"
+                                                    class="text-gray-300 hover:text-gray-400 duration-500 ease-in-out"><i
+                                                        class="ri-arrow-right-s-line"></i> Men</a></li>
+                                            <li class="mt-2.5"><a href="#"
+                                                    class="text-gray-300 hover:text-gray-400 duration-500 ease-in-out"><i
+                                                        class="ri-arrow-right-s-line"></i> Jackets & Coats </a></li>
+                                            <li class="mt-2.5"><a href="#"
+                                                    class="text-gray-300 hover:text-gray-400 duration-500 ease-in-out"><i
+                                                        class="ri-arrow-right-s-line"></i> Jeans </a></li>
+                                            <li class="mt-2.5"><a href="#"
+                                                    class="text-gray-300 hover:text-gray-400 duration-500 ease-in-out"><i
+                                                        class="ri-arrow-right-s-line"></i> Loungewear </a></li>
+                                            <li class="mt-2.5"><a href="#"
+                                                    class="text-gray-300 hover:text-gray-400 duration-500 ease-in-out"><i
+                                                        class="ri-arrow-right-s-line"></i> Polo shirts </a></li>
+                                            <li class="mt-2.5"><a href="#"
+                                                    class="text-gray-300 hover:text-gray-400 duration-500 ease-in-out"><i
+                                                        class="ri-arrow-right-s-line"></i> Shirts</a></li>
+                                        </ul>
+                                    </div><!--end col-->
+
+                                    <div class="md:col-span-4">
+                                        <ul class="list-none footer-list mt-6">
+                                            <li><a href="#"
+                                                    class="text-gray-300 hover:text-gray-400 duration-500 ease-in-out"><i
+                                                        class="ri-arrow-right-s-line"></i> Shorts </a></li>
+                                            <li class="mt-2.5"><a href="#"
+                                                    class="text-gray-300 hover:text-gray-400 duration-500 ease-in-out"><i
+                                                        class="ri-arrow-right-s-line"></i> Suits Swimwear </a></li>
+                                            <li class="mt-2.5"><a href="#"
+                                                    class="text-gray-300 hover:text-gray-400 duration-500 ease-in-out"><i
+                                                        class="ri-arrow-right-s-line"></i> T-shirts </a></li>
+                                            <li class="mt-2.5"><a href="#"
+                                                    class="text-gray-300 hover:text-gray-400 duration-500 ease-in-out"><i
+                                                        class="ri-arrow-right-s-line"></i> Tracksuits </a></li>
+                                            <li class="mt-2.5"><a href="#"
+                                                    class="text-gray-300 hover:text-gray-400 duration-500 ease-in-out"><i
+                                                        class="ri-arrow-right-s-line"></i> Trousers</a></li>
+                                            <li class="mt-2.5"><a href="#"
+                                                    class="text-gray-300 hover:text-gray-400 duration-500 ease-in-out"><i
+                                                        class="ri-arrow-right-s-line"></i> Shirts</a></li>
+                                        </ul>
+                                    </div><!--end col-->
+
+                                    <div class="md:col-span-4">
+                                        <ul class="list-none footer-list mt-6">
+                                            <li><a href="#"
+                                                    class="text-gray-300 hover:text-gray-400 duration-500 ease-in-out"><i
+                                                        class="ri-arrow-right-s-line"></i> My account </a></li>
+                                            <li class="mt-2.5"><a href="#"
+                                                    class="text-gray-300 hover:text-gray-400 duration-500 ease-in-out"><i
+                                                        class="ri-arrow-right-s-line"></i> Order History </a></li>
+                                            <li class="mt-2.5"><a href="#"
+                                                    class="text-gray-300 hover:text-gray-400 duration-500 ease-in-out"><i
+                                                        class="ri-arrow-right-s-line"></i> Wish List </a></li>
+                                            <li class="mt-2.5"><a href="#"
+                                                    class="text-gray-300 hover:text-gray-400 duration-500 ease-in-out"><i
+                                                        class="ri-arrow-right-s-line"></i> Newsletter</a></li>
+                                            <li class="mt-2.5"><a href="#"
+                                                    class="text-gray-300 hover:text-gray-400 duration-500 ease-in-out"><i
+                                                        class="ri-arrow-right-s-line"></i> Affiliate</a></li>
+                                            <li class="mt-2.5"><a href="#"
+                                                    class="text-gray-300 hover:text-gray-400 duration-500 ease-in-out"><i
+                                                        class="ri-arrow-right-s-line"></i> Returns</a></li>
+                                        </ul>
+                                    </div><!--end col-->
+                                </div>
+                            </div>
+
+                            <div class="lg:col-span-3 md:col-span-4">
+                                <h5 class="tracking-[1px] text-gray-100 font-semibold">Newsletter</h5>
+                                <p class="mt-6">Sign up and receive the latest tips via email.</p>
+                                <form>
+                                    <div class="grid grid-cols-1">
+                                        <div class="my-3">
+                                            <label class="form-label">Write your email <span
+                                                    class="text-red-600">*</span></label>
+                                            <div class="form-icon relative mt-2">
+                                                <i class="ri-mail-line absolute top-1.5 inset-s-4"></i>
+                                                <input type="email"
+                                                    class="ps-12 rounded-sm w-full py-2 px-3 h-10 bg-gray-800 border-0 text-gray-100 focus:shadow-none focus:ring-0 placeholder:text-gray-200 outline-none"
+                                                    placeholder="Email" name="email" required="">
+                                            </div>
+                                        </div>
+
+                                        <button type="submit" id="submitsubscribe" name="send"
+                                            class="py-2 px-5 inline-block font-semibold tracking-wide align-middle duration-500 text-base text-center bg-primary text-white rounded-md">Subscribe</button>
+                                    </div>
+                                </form>
+                            </div><!--end col-->
+                        </div><!--end grid-->
+                    </div><!--end col-->
+                </div>
+            </div><!--end grid-->
+
+            <div class="grid grid-cols-1">
+                <div class="py-7.5 px-0 border-t border-slate-800 dark:border-slate-700">
+                    <div class="grid lg:grid-cols-4 md:grid-cols-2">
+                        <div class="flex items-center lg:justify-center">
+                            <i class="ri-truck-line text-lg mb-0 me-2"></i>
+                            <h6 class="mb-0 font-medium">Free delivery</h6>
+                        </div><!--end content-->
+
+                        <div class="flex items-center lg:justify-center">
+                            <i class="ri-archive-line align-middle text-lg mb-0 me-2"></i>
+                            <h6 class="mb-0 font-medium">Non-contact shipping</h6>
+                        </div><!--end content-->
+
+                        <div class="flex items-center lg:justify-center">
+                            <i class="ri-cash-line text-lg mb-0 me-2"></i>
+                            <h6 class="mb-0 font-medium">Money-back quarantee</h6>
+                        </div><!--end content-->
+
+                        <div class="flex items-center lg:justify-center">
+                            <i class="ri-shield-check-line align-middle text-lg mb-0 me-2"></i>
+                            <h6 class="mb-0 font-medium">Secure payments</h6>
+                        </div><!--end content-->
+                    </div><!--end grid-->
+                </div><!--end-->
+            </div><!--end grid-->
+        </div><!--end container-->
+
+        <div class="py-7.5 px-0 border-t border-slate-800 dark:border-slate-700">
+            <div class="container relative text-center">
+                <div class="grid md:grid-cols-2 items-center">
+                    <div class="md:text-start text-center">
+                        <p class="mb-0">©
+                            <script>document.write(new Date().getFullYear())</script> Cartzio. Design with <i
+                                class="ri-heart-fill text-red-600"></i> by <a href="https://shreethemes.in/"
+                                target="_blank" class="text-reset">Shreethemes</a>.
+                        </p>
+                    </div>
+
+                    <ul class="list-none md:text-end text-center mt-6 md:mt-0">
+                        <li class="inline"><a href="#"><img src="assets/images/payments/american-express.jpg"
+                                    class="max-h-6 rounded-sm inline" title="American Express" alt=""></a></li>
+                        <li class="inline"><a href="#"><img src="assets/images/payments/discover.jpg"
+                                    class="max-h-6 rounded-sm inline" title="Discover" alt=""></a></li>
+                        <li class="inline"><a href="#"><img src="assets/images/payments/mastercard.jpg"
+                                    class="max-h-6 rounded-sm inline" title="Master Card" alt=""></a></li>
+                        <li class="inline"><a href="#"><img src="assets/images/payments/paypal.jpg"
+                                    class="max-h-6 rounded-sm inline" title="Paypal" alt=""></a></li>
+                        <li class="inline"><a href="#"><img src="assets/images/payments/visa.jpg"
+                                    class="max-h-6 rounded-sm inline" title="Visa" alt=""></a></li>
+                    </ul>
+                </div><!--end grid-->
+            </div><!--end container-->
+        </div>
+    </footer><!--end footer-->
+    <!-- Footer End -->
+
+    <!-- Back to top -->
+    <a href="#" onclick="topFunction()" id="back-to-top"
+        class="back-to-top fixed hidden text-lg rounded-full z-10 bottom-5 inset-e-5 size-9 text-center bg-primary text-white justify-center items-center"><i
+            class="ri-arrow-up-s-line"></i></a>
+    <!-- Back to top -->
+
+    <!-- Switcher -->
+    <div class="fixed top-1/4 -left-2 z-50">
+        <span class="relative inline-block rotate-90">
+            <input type="checkbox" class="checkbox opacity-0 absolute" id="chk">
+            <label
+                class="label bg-slate-900 dark:bg-white shadow-sm dark:shadow-gray-800 cursor-pointer rounded-full flex justify-between items-center p-1 w-14 h-8"
+                for="chk">
+                <i class="ri-moon-line text-lg text-yellow-500"></i>
+                <i class="ri-sun-line text-lg text-yellow-500"></i>
+                <span class="ball bg-white dark:bg-slate-900 rounded-full absolute top-0.5 left-0.5 size-7"></span>
+            </label>
+        </span>
+    </div>
+
+    <!-- LTR & RTL Mode Code -->
+    <div class="fixed top-[40%] -left-3 z-50">
+        <a href="#" id="switchRtl">
+            <span
+                class="py-1 px-3 relative inline-block rounded-b-md -rotate-90 bg-white dark:bg-slate-900 shadow-md dark:shadow-sm dark:shadow-gray-800 font-semibold rtl:block ltr:hidden">LTR</span>
+            <span
+                class="py-1 px-3 relative inline-block rounded-b-md -rotate-90 bg-white dark:bg-slate-900 shadow-md dark:shadow-sm dark:shadow-gray-800 font-semibold ltr:block rtl:hidden">RTL</span>
+        </a>
+    </div>
+    <!-- LTR & RTL Mode Code -->
+
+    <!-- JAVASCRIPTS -->
+    <script src="assets/js/plugins.init.js"></script>
+    <script src="assets/js/app.js"></script>
+    <!-- JAVASCRIPTS -->
+</body>
+
+
+<!-- Mirrored from https://cartzio.vercel.app/layouts/recently-viewed-product.html by HTTrack Website Copier/3.x [XR&CO], Sun, 20 Dec 2026 22:34:31 GMT -->
+</html>
